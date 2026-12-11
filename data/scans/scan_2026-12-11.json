@@ -1,0 +1,6409 @@
+{
+  "scan_date": "2026-12-11 15:44",
+  "total_scanned": 246,
+  "near_support": [
+    {
+      "symbol": "AUBANK",
+      "name": "AU Small Finance Bank",
+      "sector": "Banking",
+      "current_price": 955.1,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 941.4,
+        "high": 960.0,
+        "score": 4,
+        "touches": 6,
+        "last_touch": "2026-07-26",
+        "distance_pct": 0.51,
+        "backtest": {
+          "wins": 6,
+          "total": 6,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 22.9,
+        "roe": 15.7,
+        "de": null,
+        "mcap_cr": 71577.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 1144.1,
+      "week_52_low": 831.65,
+      "dma_200": 997.18,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 913.16,
+        "target": 1089.16,
+        "risk_pct": 4.4,
+        "reward_pct": 14.0,
+        "rr_ratio": 3.2
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 32.3,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 14.8
+    },
+    {
+      "symbol": "TATASTEEL",
+      "name": "Tata Steel",
+      "sector": "Metals",
+      "current_price": 161.3,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 156.7,
+        "high": 160.06,
+        "score": 4,
+        "touches": 4,
+        "last_touch": "2026-11-24",
+        "distance_pct": 0.77,
+        "backtest": {
+          "wins": 3,
+          "total": 4,
+          "win_rate": 75.0
+        }
+      },
+      "fundamentals": {
+        "pe": 17.5,
+        "roe": 11.7,
+        "de": 96.86,
+        "mcap_cr": 201171.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 224.4,
+      "week_52_low": 156.7,
+      "dma_200": 190.57,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 152.0,
+        "target": 193.17,
+        "risk_pct": 5.8,
+        "reward_pct": 19.8,
+        "rr_ratio": 3.4
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 51.7,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 2.9
+    },
+    {
+      "symbol": "COALINDIA",
+      "name": "Coal India",
+      "sector": "Mining",
+      "current_price": 389.55,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 379.95,
+        "high": 383.5,
+        "score": 4,
+        "touches": 6,
+        "last_touch": "2026-11-24",
+        "distance_pct": 1.55,
+        "backtest": {
+          "wins": 3,
+          "total": 6,
+          "win_rate": 50.0
+        }
+      },
+      "fundamentals": {
+        "pe": 7.2,
+        "roe": 28.3,
+        "de": 12.02,
+        "mcap_cr": 240069.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 491.25,
+      "week_52_low": 378.35,
+      "dma_200": 428.52,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 368.55,
+        "target": 403.38,
+        "risk_pct": 5.4,
+        "reward_pct": 3.5,
+        "rr_ratio": 0.6
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 58.1,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 3.0
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "name": "Hindustan Unilever",
+      "sector": "FMCG",
+      "current_price": 2198.8,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 2114.2,
+        "high": 2150.0,
+        "score": 4,
+        "touches": 5,
+        "last_touch": "2026-06-29",
+        "distance_pct": 2.22,
+        "backtest": {
+          "wins": 4,
+          "total": 5,
+          "win_rate": 80.0
+        }
+      },
+      "fundamentals": {
+        "pe": 48.3,
+        "roe": 21.6,
+        "de": 3.4,
+        "mcap_cr": 516628.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 2479.6,
+      "week_52_low": 1758.2,
+      "dma_200": 2099.03,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 2050.77,
+        "target": 2229.05,
+        "risk_pct": 6.7,
+        "reward_pct": 1.4,
+        "rr_ratio": 0.2
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 53.8,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 25.1
+    },
+    {
+      "symbol": "DMART",
+      "name": "Avenue Supermarts",
+      "sector": "Retail",
+      "current_price": 3535.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 3340.0,
+        "high": 3443.0,
+        "score": 4.5,
+        "touches": 5,
+        "last_touch": "2026-11-22",
+        "distance_pct": 2.6,
+        "backtest": {
+          "wins": 5,
+          "total": 5,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 74.3,
+        "roe": 12.7,
+        "de": 16.34,
+        "mcap_cr": 230600.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 4644.0,
+      "week_52_low": 3102.3,
+      "dma_200": 3906.76,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 3239.8,
+        "target": 3899.3,
+        "risk_pct": 8.4,
+        "reward_pct": 10.3,
+        "rr_ratio": 1.2
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 53.1,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 13.9
+    },
+    {
+      "symbol": "GRASIM",
+      "name": "Grasim Industries",
+      "sector": "Cement",
+      "current_price": 3156.3,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 3034.9,
+        "high": 3072.3,
+        "score": 4,
+        "touches": 4,
+        "last_touch": "2026-07-19",
+        "distance_pct": 2.66,
+        "backtest": {
+          "wins": 4,
+          "total": 4,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 43.7,
+        "roe": 6.4,
+        "de": 144.34,
+        "mcap_cr": 214088.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 3411.1,
+      "week_52_low": 2502.5,
+      "dma_200": 3026.51,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 2943.85,
+        "target": 3397.73,
+        "risk_pct": 6.7,
+        "reward_pct": 7.6,
+        "rr_ratio": 1.1
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 52.6,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 26.1
+    },
+    {
+      "symbol": "HINDALCO",
+      "name": "Hindalco",
+      "sector": "Metals",
+      "current_price": 905.45,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 835.95,
+        "high": 881.0,
+        "score": 4,
+        "touches": 8,
+        "last_touch": "2026-11-24",
+        "distance_pct": 2.7,
+        "backtest": {
+          "wins": 8,
+          "total": 8,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 10.5,
+        "roe": 13.0,
+        "de": 74.14,
+        "mcap_cr": 200995.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 1176.0,
+      "week_52_low": 831.15,
+      "dma_200": 977.95,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 810.87,
+        "target": 979.85,
+        "risk_pct": 10.4,
+        "reward_pct": 8.2,
+        "rr_ratio": 0.8
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 49.3,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 8.9
+    },
+    {
+      "symbol": "ONGC",
+      "name": "ONGC",
+      "sector": "Energy",
+      "current_price": 219.29,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 215.48,
+        "high": 219.6,
+        "score": 4,
+        "touches": 5,
+        "last_touch": "2026-11-24",
+        "distance_pct": 0.14,
+        "backtest": {
+          "wins": 4,
+          "total": 5,
+          "win_rate": 80.0
+        }
+      },
+      "fundamentals": {
+        "pe": 5.7,
+        "roe": 12.1,
+        "de": 42.22,
+        "mcap_cr": 275873.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 307.5,
+      "week_52_low": 217.95,
+      "dma_200": 250.65,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 209.02,
+        "target": 251.56,
+        "risk_pct": 4.7,
+        "reward_pct": 14.7,
+        "rr_ratio": 3.1
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 48.8,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 0.6
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "name": "HDFC Life Insurance",
+      "sector": "Insurance",
+      "current_price": 591.85,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 578.4,
+        "high": 600.35,
+        "score": 3,
+        "touches": 6,
+        "last_touch": "2026-04-29",
+        "distance_pct": 0.23,
+        "backtest": {
+          "wins": 5,
+          "total": 6,
+          "win_rate": 83.3
+        }
+      },
+      "fundamentals": {
+        "pe": 62.5,
+        "roe": 11.3,
+        "de": 15.92,
+        "mcap_cr": 128570.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 782.2,
+      "week_52_low": 508.05,
+      "dma_200": 579.28,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 561.05,
+        "target": 566.04,
+        "risk_pct": 5.2,
+        "reward_pct": -4.4,
+        "rr_ratio": -0.8
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 46.7,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 16.5
+    },
+    {
+      "symbol": "IDFCFIRSTB",
+      "name": "IDFC First Bank",
+      "sector": "Banking",
+      "current_price": 83.83,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 82.5,
+        "high": 83.61,
+        "score": 2.5,
+        "touches": 3,
+        "last_touch": "2026-08-30",
+        "distance_pct": 0.26,
+        "backtest": {
+          "wins": 0,
+          "total": 3,
+          "win_rate": 0.0
+        }
+      },
+      "fundamentals": {
+        "pe": 24.4,
+        "roe": 6.3,
+        "de": null,
+        "mcap_cr": 72339.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 89.61,
+      "week_52_low": 58.08,
+      "dma_200": 76.83,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 80.02,
+        "target": 87.84,
+        "risk_pct": 4.5,
+        "reward_pct": 4.8,
+        "rr_ratio": 1.1
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 50.5,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 44.3
+    },
+    {
+      "symbol": "POWERGRID",
+      "name": "Power Grid Corp",
+      "sector": "Energy",
+      "current_price": 265.45,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 261.7,
+        "high": 264.65,
+        "score": 2.5,
+        "touches": 3,
+        "last_touch": "2026-09-06",
+        "distance_pct": 0.3,
+        "backtest": {
+          "wins": 2,
+          "total": 3,
+          "win_rate": 66.7
+        }
+      },
+      "fundamentals": {
+        "pe": 14.9,
+        "roe": 15.7,
+        "de": 145.8,
+        "mcap_cr": 246885.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 324.95,
+      "week_52_low": 242.3,
+      "dma_200": 281.24,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 253.85,
+        "target": 297.6,
+        "risk_pct": 4.4,
+        "reward_pct": 12.1,
+        "rr_ratio": 2.7
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 47.3,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 9.6
+    },
+    {
+      "symbol": "CIPLA",
+      "name": "Cipla",
+      "sector": "Pharma",
+      "current_price": 1496.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1451.2,
+        "high": 1490.3,
+        "score": 3,
+        "touches": 10,
+        "last_touch": "2025-12-09",
+        "distance_pct": 0.38,
+        "backtest": {
+          "wins": 4,
+          "total": 10,
+          "win_rate": 40.0
+        }
+      },
+      "fundamentals": {
+        "pe": 41.7,
+        "roe": 8.3,
+        "de": 1.97,
+        "mcap_cr": 120861.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1539.7,
+      "week_52_low": 1165.7,
+      "dma_200": 1375.55,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 1407.66,
+        "target": 1537.82,
+        "risk_pct": 5.9,
+        "reward_pct": 2.8,
+        "rr_ratio": 0.5
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 58.2,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 28.3
+    },
+    {
+      "symbol": "BPCL",
+      "name": "Bharat Petroleum",
+      "sector": "Energy",
+      "current_price": 305.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 296.0,
+        "high": 307.15,
+        "score": 4.5,
+        "touches": 9,
+        "last_touch": "2026-09-10",
+        "distance_pct": 0.7,
+        "backtest": {
+          "wins": 9,
+          "total": 9,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 8.2,
+        "roe": 16.2,
+        "de": 62.16,
+        "mcap_cr": 132324.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 391.65,
+      "week_52_low": 266.6,
+      "dma_200": 307.69,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 287.12,
+        "target": 324.2,
+        "risk_pct": 5.9,
+        "reward_pct": 6.3,
+        "rr_ratio": 1.1
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 45.8,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 14.4
+    },
+    {
+      "symbol": "RELIANCE",
+      "name": "Reliance Industries",
+      "sector": "Energy",
+      "current_price": 1284.7,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1249.8,
+        "high": 1307.0,
+        "score": 4,
+        "touches": 9,
+        "last_touch": "2026-07-26",
+        "distance_pct": 0.78,
+        "backtest": {
+          "wins": 7,
+          "total": 9,
+          "win_rate": 77.8
+        }
+      },
+      "fundamentals": {
+        "pe": 21.2,
+        "roe": 8.8,
+        "de": 44.33,
+        "mcap_cr": 1738517.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1611.8,
+      "week_52_low": 1152.2,
+      "dma_200": 1315.31,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 1212.31,
+        "target": 1327.05,
+        "risk_pct": 5.6,
+        "reward_pct": 3.3,
+        "rr_ratio": 0.6
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 48.8,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 11.5
+    },
+    {
+      "symbol": "TATACONSUM",
+      "name": "Tata Consumer",
+      "sector": "FMCG",
+      "current_price": 1146.1,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1131.9,
+        "high": 1135.6,
+        "score": 2,
+        "touches": 4,
+        "last_touch": "2026-05-06",
+        "distance_pct": 0.92,
+        "backtest": {
+          "wins": 4,
+          "total": 4,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 66.8,
+        "roe": 7.6,
+        "de": 10.77,
+        "mcap_cr": 113431.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1282.7,
+      "week_52_low": 916.0,
+      "dma_200": 1087.89,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 1097.94,
+        "target": 1195.89,
+        "risk_pct": 4.2,
+        "reward_pct": 4.3,
+        "rr_ratio": 1.0
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 56.9,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 25.1
+    },
+    {
+      "symbol": "SBILIFE",
+      "name": "SBI Life Insurance",
+      "sector": "Insurance",
+      "current_price": 1787.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1700.4,
+        "high": 1769.5,
+        "score": 3,
+        "touches": 13,
+        "last_touch": "2026-06-14",
+        "distance_pct": 0.98,
+        "backtest": {
+          "wins": 12,
+          "total": 13,
+          "win_rate": 92.3
+        }
+      },
+      "fundamentals": {
+        "pe": 67.7,
+        "roe": 13.7,
+        "de": null,
+        "mcap_cr": 179317.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 2132.0,
+      "week_52_low": 1607.7,
+      "dma_200": 1813.02,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 1649.39,
+        "target": 1899.72,
+        "risk_pct": 7.7,
+        "reward_pct": 6.3,
+        "rr_ratio": 0.8
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 54.8,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 11.2
+    },
+    {
+      "symbol": "ITC",
+      "name": "ITC",
+      "sector": "FMCG",
+      "current_price": 305.5,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 300.1,
+        "high": 302.0,
+        "score": 3.0,
+        "touches": 3,
+        "last_touch": "2026-05-11",
+        "distance_pct": 1.15,
+        "backtest": {
+          "wins": 3,
+          "total": 3,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 20.4,
+        "roe": 26.8,
+        "de": 0.68,
+        "mcap_cr": 382874.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 409.5,
+      "week_52_low": 252.8,
+      "dma_200": 287.4,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 291.1,
+        "target": 315.77,
+        "risk_pct": 4.7,
+        "reward_pct": 3.4,
+        "rr_ratio": 0.7
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 50.7,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 20.8
+    },
+    {
+      "symbol": "ADANIENT",
+      "name": "Adani Enterprises",
+      "sector": "Conglomerate",
+      "current_price": 2475.4,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 2405.1,
+        "high": 2441.1,
+        "score": 4.5,
+        "touches": 5,
+        "last_touch": "2026-11-01",
+        "distance_pct": 1.39,
+        "backtest": {
+          "wins": 5,
+          "total": 5,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 52.8,
+        "roe": 6.4,
+        "de": 113.71,
+        "mcap_cr": 335100.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 3245.0,
+      "week_52_low": 1753.0,
+      "dma_200": 2679.72,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 2332.95,
+        "target": 2295.95,
+        "risk_pct": 5.8,
+        "reward_pct": -7.2,
+        "rr_ratio": -1.2
+      },
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 42.2,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 41.2
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "name": "Asian Paints",
+      "sector": "Consumer",
+      "current_price": 2616.6,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 2579.9,
+        "high": 2579.9,
+        "score": 3.5,
+        "touches": 2,
+        "last_touch": "2026-07-19",
+        "distance_pct": 1.4,
+        "backtest": {
+          "wins": 2,
+          "total": 2,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 51.9,
+        "roe": 23.0,
+        "de": 20.51,
+        "mcap_cr": 250792.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 2914.5,
+      "week_52_low": 2115.0,
+      "dma_200": 2519.91,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 2502.5,
+        "target": 2878.47,
+        "risk_pct": 4.4,
+        "reward_pct": 10.0,
+        "rr_ratio": 2.3
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 46.8,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 23.7
+    },
+    {
+      "symbol": "NTPC",
+      "name": "NTPC",
+      "sector": "Energy",
+      "current_price": 318.2,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 313.5,
+        "high": 331.2,
+        "score": 4,
+        "touches": 16,
+        "last_touch": "2026-11-24",
+        "distance_pct": 1.4,
+        "backtest": {
+          "wins": 10,
+          "total": 16,
+          "win_rate": 62.5
+        }
+      },
+      "fundamentals": {
+        "pe": 10.6,
+        "roe": 14.5,
+        "de": 126.0,
+        "mcap_cr": 308548.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 414.4,
+      "week_52_low": 292.05,
+      "dma_200": 350.93,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 304.09,
+        "target": 345.96,
+        "risk_pct": 4.4,
+        "reward_pct": 8.7,
+        "rr_ratio": 2.0
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 47.7,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 9.0
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "name": "Bajaj Finserv",
+      "sector": "Finance",
+      "current_price": 1865.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1822.0,
+        "high": 1823.5,
+        "score": 3,
+        "touches": 2,
+        "last_touch": "2026-07-16",
+        "distance_pct": 2.23,
+        "backtest": {
+          "wins": 2,
+          "total": 2,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 28.2,
+        "roe": 15.2,
+        "de": 281.69,
+        "mcap_cr": 298446.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 2118.5,
+      "week_52_low": 1597.0,
+      "dma_200": 1832.05,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 1767.34,
+        "target": 2079.39,
+        "risk_pct": 5.2,
+        "reward_pct": 11.5,
+        "rr_ratio": 2.2
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 44.8,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 16.8
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "name": "UltraTech Cement",
+      "sector": "Cement",
+      "current_price": 12200.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 11940.0,
+        "high": 12075.0,
+        "score": 2.0,
+        "touches": 3,
+        "last_touch": "2025-10-07",
+        "distance_pct": 1.02,
+        "backtest": {
+          "wins": 3,
+          "total": 3,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 41.3,
+        "roe": 11.5,
+        "de": 37.69,
+        "mcap_cr": 358759.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 13110.0,
+      "week_52_low": 10325.0,
+      "dma_200": 11584.88,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 11581.8,
+        "target": 13065.0,
+        "risk_pct": 5.1,
+        "reward_pct": 7.1,
+        "rr_ratio": 1.4
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 54.1,
+      "confidence": "LOW",
+      "near_52w_low_pct": 18.2
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "name": "Bandhan Bank",
+      "sector": "Banking",
+      "current_price": 157.51,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 153.43,
+        "high": 154.53,
+        "score": 2.5,
+        "touches": 3,
+        "last_touch": "2025-09-28",
+        "distance_pct": 1.89,
+        "backtest": {
+          "wins": 3,
+          "total": 3,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 13.8,
+        "roe": 7.3,
+        "de": null,
+        "mcap_cr": 25377.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 220.76,
+      "week_52_low": 136.9,
+      "dma_200": 178.79,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 148.83,
+        "target": 177.2,
+        "risk_pct": 5.5,
+        "reward_pct": 12.5,
+        "rr_ratio": 2.3
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 38.5,
+      "confidence": "LOW",
+      "near_52w_low_pct": 15.1
+    },
+    {
+      "symbol": "ALKEM",
+      "name": "Alkem Laboratories Ltd.",
+      "sector": "Healthcare",
+      "current_price": 5120.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 5051.0,
+        "high": 5204.5,
+        "score": 4,
+        "touches": 9,
+        "last_touch": "2026-11-22",
+        "distance_pct": 0.15,
+        "backtest": {
+          "wins": 7,
+          "total": 9,
+          "win_rate": 77.8
+        }
+      },
+      "fundamentals": {
+        "pe": 29.6,
+        "roe": 14.2,
+        "de": 14.72,
+        "mcap_cr": 61217.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 5933.5,
+      "week_52_low": 4811.0,
+      "dma_200": 5366.66,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 4899.47,
+        "target": 5472.4,
+        "risk_pct": 4.3,
+        "reward_pct": 6.9,
+        "rr_ratio": 1.6
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 50.3,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 6.4
+    },
+    {
+      "symbol": "AIAENG",
+      "name": "AIA Engineering Ltd.",
+      "sector": "Capital Goods",
+      "current_price": 3107.2,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 3001.1,
+        "high": 3093.3,
+        "score": 4,
+        "touches": 12,
+        "last_touch": "2026-11-08",
+        "distance_pct": 0.45,
+        "backtest": {
+          "wins": 8,
+          "total": 12,
+          "win_rate": 66.7
+        }
+      },
+      "fundamentals": {
+        "pe": 23.4,
+        "roe": 15.6,
+        "de": 1.26,
+        "mcap_cr": 28997.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 5180.0,
+      "week_52_low": 3082.7,
+      "dma_200": 4004.39,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 2911.07,
+        "target": 3492.4,
+        "risk_pct": 6.3,
+        "reward_pct": 12.4,
+        "rr_ratio": 2.0
+      },
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 58.8,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 0.8
+    },
+    {
+      "symbol": "ASTRAL",
+      "name": "Astral Ltd.",
+      "sector": "Capital Goods",
+      "current_price": 1221.2,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1215.5,
+        "high": 1263.7,
+        "score": 4,
+        "touches": 8,
+        "last_touch": "2026-11-08",
+        "distance_pct": 0.47,
+        "backtest": {
+          "wins": 7,
+          "total": 8,
+          "win_rate": 87.5
+        }
+      },
+      "fundamentals": {
+        "pe": 57.8,
+        "roe": 14.2,
+        "de": 7.86,
+        "mcap_cr": 32808.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1768.7,
+      "week_52_low": 1215.5,
+      "dma_200": 1466.53,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 1179.03,
+        "target": 1548.88,
+        "risk_pct": 3.5,
+        "reward_pct": 26.8,
+        "rr_ratio": 7.7
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 56.9,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 0.5
+    },
+    {
+      "symbol": "CIEINDIA",
+      "name": "CIE Automotive India Ltd.",
+      "sector": "Automobile and Auto Components",
+      "current_price": 392.5,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 390.55,
+        "high": 401.9,
+        "score": 4.5,
+        "touches": 6,
+        "last_touch": "2026-07-26",
+        "distance_pct": 0.5,
+        "backtest": {
+          "wins": 4,
+          "total": 6,
+          "win_rate": 66.7
+        }
+      },
+      "fundamentals": {
+        "pe": 16.1,
+        "roe": null,
+        "de": 6.63,
+        "mcap_cr": 14890.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 526.0,
+      "week_52_low": 341.0,
+      "dma_200": 425.37,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 378.83,
+        "target": 483.31,
+        "risk_pct": 3.5,
+        "reward_pct": 23.1,
+        "rr_ratio": 6.6
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 58.1,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 15.1
+    },
+    {
+      "symbol": "AARTIIND",
+      "name": "Aarti Industries Ltd.",
+      "sector": "Chemicals",
+      "current_price": 443.5,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 433.3,
+        "high": 440.6,
+        "score": 4,
+        "touches": 4,
+        "last_touch": "2026-11-24",
+        "distance_pct": 0.65,
+        "backtest": {
+          "wins": 4,
+          "total": 4,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 27.1,
+        "roe": 9.9,
+        "de": 82.78,
+        "mcap_cr": 16088.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 551.75,
+      "week_52_low": 338.05,
+      "dma_200": 468.98,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 420.3,
+        "target": 493.21,
+        "risk_pct": 5.2,
+        "reward_pct": 11.2,
+        "rr_ratio": 2.2
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 63.9,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 31.2
+    },
+    {
+      "symbol": "EMBASSY",
+      "name": "EMBASSY OFFICE PARKS REIT",
+      "sector": "Realty",
+      "current_price": 432.05,
+      "day_change_pct": 1.26,
+      "zone": {
+        "low": 407.0,
+        "high": 435.0,
+        "score": 4,
+        "touches": 19,
+        "last_touch": "2026-11-24",
+        "distance_pct": 0.68,
+        "backtest": {
+          "wins": 14,
+          "total": 19,
+          "win_rate": 73.7
+        }
+      },
+      "fundamentals": {
+        "pe": 35.9,
+        "roe": null,
+        "de": null,
+        "mcap_cr": 35064.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 462.0,
+      "week_52_low": 407.0,
+      "dma_200": 431.1,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 394.79,
+        "target": 446.92,
+        "risk_pct": 8.6,
+        "reward_pct": 3.4,
+        "rr_ratio": 0.4
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 78.0,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 6.2
+    },
+    {
+      "symbol": "DOMS",
+      "name": "DOMS Industries Ltd.",
+      "sector": "Fast Moving Consumer Goods",
+      "current_price": 2319.5,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 2250.0,
+        "high": 2346.0,
+        "score": 3.5,
+        "touches": 11,
+        "last_touch": "2026-02-01",
+        "distance_pct": 1.14,
+        "backtest": {
+          "wins": 11,
+          "total": 11,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 72.0,
+        "roe": 15.9,
+        "de": 18.99,
+        "mcap_cr": 14077.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 2755.0,
+      "week_52_low": 1775.0,
+      "dma_200": 2206.89,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 2182.5,
+        "target": 2411.56,
+        "risk_pct": 5.9,
+        "reward_pct": 4.0,
+        "rr_ratio": 0.7
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 46.1,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 30.7
+    },
+    {
+      "symbol": "ATUL",
+      "name": "Atul Ltd.",
+      "sector": "Chemicals",
+      "current_price": 5054.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 4960.0,
+        "high": 4995.0,
+        "score": 4.0,
+        "touches": 3,
+        "last_touch": "2026-11-22",
+        "distance_pct": 1.17,
+        "backtest": {
+          "wins": 2,
+          "total": 3,
+          "win_rate": 66.7
+        }
+      },
+      "fundamentals": {
+        "pe": 19.6,
+        "roe": 12.4,
+        "de": 2.54,
+        "mcap_cr": 14813.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 7180.0,
+      "week_52_low": 4960.0,
+      "dma_200": 6232.09,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 4811.2,
+        "target": 6988.2,
+        "risk_pct": 4.8,
+        "reward_pct": 38.3,
+        "rr_ratio": 8.0
+      },
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 77.9,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 1.9
+    },
+    {
+      "symbol": "BIRET",
+      "name": "Brookfield India Real Estate Trust",
+      "sector": "Realty",
+      "current_price": 314.27,
+      "day_change_pct": -0.3,
+      "zone": {
+        "low": 300.0,
+        "high": 320.55,
+        "score": 4,
+        "touches": 15,
+        "last_touch": "2026-10-25",
+        "distance_pct": 1.22,
+        "backtest": {
+          "wins": 11,
+          "total": 15,
+          "win_rate": 73.3
+        }
+      },
+      "fundamentals": {
+        "pe": 32.7,
+        "roe": null,
+        "de": null,
+        "mcap_cr": 21867.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 375.69,
+      "week_52_low": 300.0,
+      "dma_200": 330.01,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 291.0,
+        "target": 322.66,
+        "risk_pct": 7.4,
+        "reward_pct": 2.7,
+        "rr_ratio": 0.4
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 87.9,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 4.8
+    },
+    {
+      "symbol": "GRANULES",
+      "name": "Granules India Ltd.",
+      "sector": "Healthcare",
+      "current_price": 826.65,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 814.2,
+        "high": 816.0,
+        "score": 4,
+        "touches": 4,
+        "last_touch": "2026-09-06",
+        "distance_pct": 1.29,
+        "backtest": {
+          "wins": 4,
+          "total": 4,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 28.9,
+        "roe": 13.5,
+        "de": 16.76,
+        "mcap_cr": 22549.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 923.65,
+      "week_52_low": 531.8,
+      "dma_200": 775.19,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 789.77,
+        "target": 916.82,
+        "risk_pct": 4.5,
+        "reward_pct": 10.9,
+        "rr_ratio": 2.4
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 51.4,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 55.4
+    },
+    {
+      "symbol": "CLEAN",
+      "name": "Clean Science and Technology Ltd.",
+      "sector": "Chemicals",
+      "current_price": 661.1,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 645.05,
+        "high": 652.0,
+        "score": 4,
+        "touches": 4,
+        "last_touch": "2026-11-08",
+        "distance_pct": 1.38,
+        "backtest": {
+          "wins": 4,
+          "total": 4,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 30.2,
+        "roe": 14.7,
+        "de": 0.13,
+        "mcap_cr": 7026.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 917.0,
+      "week_52_low": 645.05,
+      "dma_200": 761.44,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 625.7,
+        "target": 886.91,
+        "risk_pct": 5.4,
+        "reward_pct": 34.2,
+        "rr_ratio": 6.3
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 57.2,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 2.5
+    },
+    {
+      "symbol": "CHOLAHLDNG",
+      "name": "Cholamandalam Financial Holdings Ltd.",
+      "sector": "Financial Services",
+      "current_price": 1422.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1357.35,
+        "high": 1400.1,
+        "score": 4,
+        "touches": 9,
+        "last_touch": "2026-08-16",
+        "distance_pct": 1.54,
+        "backtest": {
+          "wins": 7,
+          "total": 9,
+          "win_rate": 77.8
+        }
+      },
+      "fundamentals": {
+        "pe": 9.5,
+        "roe": 18.8,
+        "de": 610.13,
+        "mcap_cr": 26702.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 1965.0,
+      "week_52_low": 1236.7,
+      "dma_200": 1518.01,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 1316.63,
+        "target": 1668.98,
+        "risk_pct": 7.4,
+        "reward_pct": 17.4,
+        "rr_ratio": 2.4
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 52.4,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 15.0
+    },
+    {
+      "symbol": "BHARTIHEXA",
+      "name": "Bharti Hexacom Ltd.",
+      "sector": "Telecommunication",
+      "current_price": 1504.9,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1430.0,
+        "high": 1477.8,
+        "score": 4,
+        "touches": 8,
+        "last_touch": "2026-08-16",
+        "distance_pct": 1.8,
+        "backtest": {
+          "wins": 7,
+          "total": 8,
+          "win_rate": 87.5
+        }
+      },
+      "fundamentals": {
+        "pe": 37.8,
+        "roe": 29.0,
+        "de": 82.41,
+        "mcap_cr": 75245.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 1850.5,
+      "week_52_low": 1359.2,
+      "dma_200": 1552.79,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 1387.1,
+        "target": 1503.98,
+        "risk_pct": 7.8,
+        "reward_pct": -0.1,
+        "rr_ratio": -0.0
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 60.6,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 10.7
+    },
+    {
+      "symbol": "EIDPARRY",
+      "name": "E.I.D. Parry (India) Ltd.",
+      "sector": "Fast Moving Consumer Goods",
+      "current_price": 653.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 635.5,
+        "high": 639.0,
+        "score": 3.5,
+        "touches": 3,
+        "last_touch": "2026-11-19",
+        "distance_pct": 2.14,
+        "backtest": {
+          "wins": 3,
+          "total": 3,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 39.7,
+        "roe": 6.5,
+        "de": 15.7,
+        "mcap_cr": 11621.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1079.9,
+      "week_52_low": 594.35,
+      "dma_200": 752.0,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 616.43,
+        "target": 869.2,
+        "risk_pct": 5.6,
+        "reward_pct": 33.1,
+        "rr_ratio": 5.9
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 62.3,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 9.9
+    },
+    {
+      "symbol": "CUB",
+      "name": "City Union Bank Ltd.",
+      "sector": "Financial Services",
+      "current_price": 205.2,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 200.3,
+        "high": 200.74,
+        "score": 4.5,
+        "touches": 4,
+        "last_touch": "2026-08-09",
+        "distance_pct": 2.17,
+        "backtest": {
+          "wins": 3,
+          "total": 4,
+          "win_rate": 75.0
+        }
+      },
+      "fundamentals": {
+        "pe": 12.9,
+        "roe": 14.1,
+        "de": null,
+        "mcap_cr": 20331.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 324.1,
+      "week_52_low": 194.55,
+      "dma_200": 234.26,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 194.29,
+        "target": 247.12,
+        "risk_pct": 5.3,
+        "reward_pct": 20.4,
+        "rr_ratio": 3.8
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 52.7,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 5.5
+    },
+    {
+      "symbol": "BAGMANE",
+      "name": "Bagmane Prime Office REIT",
+      "sector": "Realty",
+      "current_price": 107.81,
+      "day_change_pct": 0.58,
+      "zone": {
+        "low": 103.66,
+        "high": 105.2,
+        "score": 4,
+        "touches": 5,
+        "last_touch": "2026-11-01",
+        "distance_pct": 2.42,
+        "backtest": {
+          "wins": 3,
+          "total": 5,
+          "win_rate": 60.0
+        }
+      },
+      "fundamentals": {
+        "pe": null,
+        "roe": null,
+        "de": null,
+        "mcap_cr": null
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 111.94,
+      "week_52_low": 102.25,
+      "dma_200": null,
+      "is_above_200dma": null,
+      "risk_reward": {
+        "stop_loss": 100.55,
+        "target": 111.2,
+        "risk_pct": 6.7,
+        "reward_pct": 3.1,
+        "rr_ratio": 0.5
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 88.2,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 5.4
+    },
+    {
+      "symbol": "BLUESTARCO",
+      "name": "Blue Star Ltd.",
+      "sector": "Consumer Durables",
+      "current_price": 1755.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1645.0,
+        "high": 1711.05,
+        "score": 3.5,
+        "touches": 14,
+        "last_touch": "2026-02-01",
+        "distance_pct": 2.5,
+        "backtest": {
+          "wins": 11,
+          "total": 14,
+          "win_rate": 78.6
+        }
+      },
+      "fundamentals": {
+        "pe": 67.6,
+        "roe": 16.2,
+        "de": 22.34,
+        "mcap_cr": 36082.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 2029.6,
+      "week_52_low": 1432.3,
+      "dma_200": 1655.25,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 1595.65,
+        "target": 1745.42,
+        "risk_pct": 9.1,
+        "reward_pct": -0.5,
+        "rr_ratio": -0.1
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 29.6,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 22.5
+    },
+    {
+      "symbol": "FIRSTCRY",
+      "name": "Brainbees Solutions Ltd.",
+      "sector": "Consumer Services",
+      "current_price": 160.93,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 156.4,
+        "high": 156.6,
+        "score": 3.5,
+        "touches": 3,
+        "last_touch": "2026-11-16",
+        "distance_pct": 2.69,
+        "backtest": {
+          "wins": 2,
+          "total": 3,
+          "win_rate": 66.7
+        }
+      },
+      "fundamentals": {
+        "pe": 48.8,
+        "roe": -2.7,
+        "de": 33.22,
+        "mcap_cr": 7810.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 312.65,
+      "week_52_low": 156.4,
+      "dma_200": 202.96,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 151.71,
+        "target": 183.04,
+        "risk_pct": 5.7,
+        "reward_pct": 13.7,
+        "rr_ratio": 2.4
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 37.8,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 2.9
+    },
+    {
+      "symbol": "CASTROLIND",
+      "name": "Castrol India Ltd.",
+      "sector": "Oil Gas & Consumable Fuels",
+      "current_price": 193.49,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 180.5,
+        "high": 188.1,
+        "score": 4,
+        "touches": 20,
+        "last_touch": "2026-11-29",
+        "distance_pct": 2.79,
+        "backtest": {
+          "wins": 11,
+          "total": 20,
+          "win_rate": 55.0
+        }
+      },
+      "fundamentals": {
+        "pe": 19.0,
+        "roe": null,
+        "de": 2.78,
+        "mcap_cr": 19139.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 203.4,
+      "week_52_low": 170.1,
+      "dma_200": 187.25,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 175.08,
+        "target": 189.02,
+        "risk_pct": 9.5,
+        "reward_pct": -2.3,
+        "rr_ratio": -0.2
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 53.0,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 13.8
+    },
+    {
+      "symbol": "BALKRISIND",
+      "name": "Balkrishna Industries Ltd.",
+      "sector": "Automobile and Auto Components",
+      "current_price": 2357.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 2152.05,
+        "high": 2290.0,
+        "score": 3.5,
+        "touches": 11,
+        "last_touch": "2026-02-01",
+        "distance_pct": 2.84,
+        "backtest": {
+          "wins": 11,
+          "total": 11,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 32.0,
+        "roe": 12.9,
+        "de": 51.88,
+        "mcap_cr": 45565.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 2775.0,
+      "week_52_low": 1964.7,
+      "dma_200": 2228.07,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 2087.49,
+        "target": 2399.44,
+        "risk_pct": 11.4,
+        "reward_pct": 1.8,
+        "rr_ratio": 0.2
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 54.6,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 20.0
+    },
+    {
+      "symbol": "AMBER",
+      "name": "Amber Enterprises India Ltd.",
+      "sector": "Consumer Durables",
+      "current_price": 6804.5,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 6736.5,
+        "high": 6801.0,
+        "score": 3,
+        "touches": 4,
+        "last_touch": "2025-11-09",
+        "distance_pct": 0.05,
+        "backtest": {
+          "wins": 4,
+          "total": 4,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 496.0,
+        "roe": 1.9,
+        "de": 80.78,
+        "mcap_cr": 24017.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 8974.0,
+      "week_52_low": 5400.5,
+      "dma_200": 7227.84,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 6534.4,
+        "target": 8161.2,
+        "risk_pct": 4.0,
+        "reward_pct": 19.9,
+        "rr_ratio": 5.0
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 21.0,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 26.0
+    },
+    {
+      "symbol": "BHARATCOAL",
+      "name": "Bharat Coking Coal Ltd.",
+      "sector": "Oil Gas & Consumable Fuels",
+      "current_price": 29.88,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 29.74,
+        "high": 29.9,
+        "score": 2.5,
+        "touches": 3,
+        "last_touch": "2026-11-24",
+        "distance_pct": 0.07,
+        "backtest": {
+          "wins": 3,
+          "total": 3,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 229.8,
+        "roe": 1.0,
+        "de": 42.55,
+        "mcap_cr": null
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 45.09,
+      "week_52_low": 28.92,
+      "dma_200": 34.06,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 28.85,
+        "target": 35.7,
+        "risk_pct": 3.5,
+        "reward_pct": 19.5,
+        "rr_ratio": 5.6
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 45.9,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 3.3
+    },
+    {
+      "symbol": "CONCOR",
+      "name": "Container Corporation of India Ltd.",
+      "sector": "Services",
+      "current_price": 404.55,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 404.25,
+        "high": 404.25,
+        "score": 3,
+        "touches": 2,
+        "last_touch": "2026-10-25",
+        "distance_pct": 0.07,
+        "backtest": {
+          "wins": 2,
+          "total": 2,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 25.3,
+        "roe": 9.3,
+        "de": 8.26,
+        "mcap_cr": 30811.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 543.7,
+      "week_52_low": 399.6,
+      "dma_200": 472.75,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 392.12,
+        "target": 540.56,
+        "risk_pct": 3.1,
+        "reward_pct": 33.6,
+        "rr_ratio": 10.8
+      },
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 54.3,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 1.2
+    },
+    {
+      "symbol": "FACT",
+      "name": "Fertilisers and Chemicals Travancore Ltd.",
+      "sector": "Chemicals",
+      "current_price": 778.9,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 771.0,
+        "high": 789.1,
+        "score": 3,
+        "touches": 6,
+        "last_touch": "2026-08-23",
+        "distance_pct": 0.07,
+        "backtest": {
+          "wins": 6,
+          "total": 6,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": null,
+        "roe": -6.5,
+        "de": 318.47,
+        "mcap_cr": 50400.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1058.6,
+      "week_52_low": 652.1,
+      "dma_200": 813.8,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 747.87,
+        "target": 932.6,
+        "risk_pct": 4.0,
+        "reward_pct": 19.7,
+        "rr_ratio": 4.9
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 32.1,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 19.4
+    },
+    {
+      "symbol": "HINDCOPPER",
+      "name": "Hindustan Copper Ltd.",
+      "sector": "Metals & Mining",
+      "current_price": 397.55,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 392.3,
+        "high": 398.0,
+        "score": 3,
+        "touches": 2,
+        "last_touch": "2026-11-24",
+        "distance_pct": 0.11,
+        "backtest": {
+          "wins": 2,
+          "total": 2,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 26.1,
+        "roe": 40.9,
+        "de": 0.02,
+        "mcap_cr": 38444.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 760.05,
+      "week_52_low": 363.2,
+      "dma_200": 499.48,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 380.53,
+        "target": 466.8,
+        "risk_pct": 4.3,
+        "reward_pct": 17.4,
+        "rr_ratio": 4.0
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 40.1,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 9.5
+    },
+    {
+      "symbol": "AJANTPHARM",
+      "name": "Ajanta Pharmaceuticals Ltd.",
+      "sector": "Healthcare",
+      "current_price": 3306.1,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 3199.9,
+        "high": 3301.0,
+        "score": 3,
+        "touches": 4,
+        "last_touch": "2026-11-18",
+        "distance_pct": 0.15,
+        "backtest": {
+          "wins": 4,
+          "total": 4,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 33.0,
+        "roe": 27.5,
+        "de": 3.17,
+        "mcap_cr": 41313.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 3796.0,
+      "week_52_low": 2545.8,
+      "dma_200": 3242.36,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 3103.9,
+        "target": 3777.45,
+        "risk_pct": 6.1,
+        "reward_pct": 14.3,
+        "rr_ratio": 2.3
+      },
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 49.3,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 29.9
+    },
+    {
+      "symbol": "BATAINDIA",
+      "name": "Bata India Ltd.",
+      "sector": "Consumer Durables",
+      "current_price": 606.6,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 599.6,
+        "high": 605.0,
+        "score": 4.5,
+        "touches": 4,
+        "last_touch": "2026-10-18",
+        "distance_pct": 0.26,
+        "backtest": {
+          "wins": 4,
+          "total": 4,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 51.9,
+        "roe": 10.9,
+        "de": 111.63,
+        "mcap_cr": 7796.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 968.95,
+      "week_52_low": 593.1,
+      "dma_200": 678.83,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 581.61,
+        "target": 773.48,
+        "risk_pct": 4.1,
+        "reward_pct": 27.5,
+        "rr_ratio": 6.7
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 48.2,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 2.3
+    },
+    {
+      "symbol": "GODREJIND",
+      "name": "Godrej Industries Ltd.",
+      "sector": "Diversified",
+      "current_price": 1054.4,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1026.0,
+        "high": 1049.6,
+        "score": 3,
+        "touches": 6,
+        "last_touch": "2025-10-19",
+        "distance_pct": 0.46,
+        "backtest": {
+          "wins": 5,
+          "total": 6,
+          "win_rate": 83.3
+        }
+      },
+      "fundamentals": {
+        "pe": 22.8,
+        "roe": 10.4,
+        "de": 251.3,
+        "mcap_cr": 35518.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1443.0,
+      "week_52_low": 744.2,
+      "dma_200": 1076.0,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 995.22,
+        "target": 1187.27,
+        "risk_pct": 5.6,
+        "reward_pct": 12.6,
+        "rr_ratio": 2.2
+      },
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 49.0,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 41.7
+    },
+    {
+      "symbol": "CRISIL",
+      "name": "CRISIL Ltd.",
+      "sector": "Financial Services",
+      "current_price": 3874.3,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 3855.0,
+        "high": 3855.0,
+        "score": 3,
+        "touches": 2,
+        "last_touch": "2026-07-12",
+        "distance_pct": 0.5,
+        "backtest": {
+          "wins": 2,
+          "total": 2,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 31.6,
+        "roe": null,
+        "de": 10.23,
+        "mcap_cr": 28333.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 4872.7,
+      "week_52_low": 3686.0,
+      "dma_200": 4270.21,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 3739.35,
+        "target": 4862.17,
+        "risk_pct": 3.5,
+        "reward_pct": 25.5,
+        "rr_ratio": 7.3
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 52.1,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 5.1
+    },
+    {
+      "symbol": "AADHARHFC",
+      "name": "Aadhar Housing Finance Ltd.",
+      "sector": "Financial Services",
+      "current_price": 419.35,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 409.0,
+        "high": 416.05,
+        "score": 3,
+        "touches": 5,
+        "last_touch": "2026-11-22",
+        "distance_pct": 0.79,
+        "backtest": {
+          "wins": 5,
+          "total": 5,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 15.7,
+        "roe": 15.7,
+        "de": 249.22,
+        "mcap_cr": 18409.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 563.0,
+      "week_52_low": 409.0,
+      "dma_200": 470.28,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 396.73,
+        "target": 515.83,
+        "risk_pct": 5.4,
+        "reward_pct": 23.0,
+        "rr_ratio": 4.3
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 61.5,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 2.5
+    },
+    {
+      "symbol": "HFCL",
+      "name": "HFCL Ltd.",
+      "sector": "Telecommunication",
+      "current_price": 182.55,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 181.05,
+        "high": 181.05,
+        "score": 3,
+        "touches": 2,
+        "last_touch": "2026-08-02",
+        "distance_pct": 0.82,
+        "backtest": {
+          "wins": 2,
+          "total": 2,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 29.6,
+        "roe": 18.7,
+        "de": 33.67,
+        "mcap_cr": 27935.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 282.25,
+      "week_52_low": 59.82,
+      "dma_200": 177.49,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 175.62,
+        "target": 78.15,
+        "risk_pct": 3.8,
+        "reward_pct": -57.2,
+        "rr_ratio": -15.1
+      },
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 47.6,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 205.2
+    },
+    {
+      "symbol": "CAMS",
+      "name": "Computer Age Management Services Ltd.",
+      "sector": "Financial Services",
+      "current_price": 728.2,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 715.5,
+        "high": 722.0,
+        "score": 3,
+        "touches": 5,
+        "last_touch": "2026-06-14",
+        "distance_pct": 0.85,
+        "backtest": {
+          "wins": 3,
+          "total": 5,
+          "win_rate": 60.0
+        }
+      },
+      "fundamentals": {
+        "pe": 35.5,
+        "roe": 38.2,
+        "de": 4.1,
+        "mcap_cr": 18107.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 844.9,
+      "week_52_low": 611.4,
+      "dma_200": 733.74,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 694.04,
+        "target": 776.32,
+        "risk_pct": 4.7,
+        "reward_pct": 6.6,
+        "rr_ratio": 1.4
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 42.4,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 19.1
+    },
+    {
+      "symbol": "ESCORTS",
+      "name": "Escorts Kubota Ltd.",
+      "sector": "Capital Goods",
+      "current_price": 2574.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 2550.1,
+        "high": 2550.1,
+        "score": 3,
+        "touches": 2,
+        "last_touch": "2026-10-04",
+        "distance_pct": 0.93,
+        "backtest": {
+          "wins": 1,
+          "total": 2,
+          "win_rate": 50.0
+        }
+      },
+      "fundamentals": {
+        "pe": 21.6,
+        "roe": 10.7,
+        "de": 1.2,
+        "mcap_cr": 28325.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 3987.8,
+      "week_52_low": 2361.0,
+      "dma_200": 2912.68,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 2473.6,
+        "target": 3173.1,
+        "risk_pct": 3.9,
+        "reward_pct": 23.3,
+        "rr_ratio": 6.0
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 44.2,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 9.0
+    },
+    {
+      "symbol": "CESC",
+      "name": "CESC Ltd.",
+      "sector": "Power",
+      "current_price": 124.82,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 122.15,
+        "high": 123.45,
+        "score": 3.5,
+        "touches": 3,
+        "last_touch": "2026-11-17",
+        "distance_pct": 1.1,
+        "backtest": {
+          "wins": 3,
+          "total": 3,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 10.8,
+        "roe": 12.2,
+        "de": 170.68,
+        "mcap_cr": 16546.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 204.5,
+      "week_52_low": 122.05,
+      "dma_200": 154.7,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 118.49,
+        "target": 171.96,
+        "risk_pct": 5.1,
+        "reward_pct": 37.8,
+        "rr_ratio": 7.4
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 45.2,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 2.3
+    },
+    {
+      "symbol": "BAJAJHFL",
+      "name": "Bajaj Housing Finance Ltd.",
+      "sector": "Financial Services",
+      "current_price": 77.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 76.0,
+        "high": 76.0,
+        "score": 3,
+        "touches": 2,
+        "last_touch": "2026-10-25",
+        "distance_pct": 1.3,
+        "backtest": {
+          "wins": 2,
+          "total": 2,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 22.8,
+        "roe": 12.4,
+        "de": 492.13,
+        "mcap_cr": 64133.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 98.29,
+      "week_52_low": 72.65,
+      "dma_200": 83.92,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 73.72,
+        "target": 93.92,
+        "risk_pct": 4.3,
+        "reward_pct": 22.0,
+        "rr_ratio": 5.1
+      },
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 65.7,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 6.0
+    },
+    {
+      "symbol": "AWL",
+      "name": "AWL Agri Business Ltd.",
+      "sector": "Fast Moving Consumer Goods",
+      "current_price": 162.1,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 159.65,
+        "high": 159.65,
+        "score": 3,
+        "touches": 2,
+        "last_touch": "2026-11-01",
+        "distance_pct": 1.51,
+        "backtest": {
+          "wins": 0,
+          "total": 2,
+          "win_rate": 0.0
+        }
+      },
+      "fundamentals": {
+        "pe": 18.2,
+        "roe": 11.1,
+        "de": 26.52,
+        "mcap_cr": 20940.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 251.0,
+      "week_52_low": 159.65,
+      "dma_200": 184.66,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 154.86,
+        "target": 200.61,
+        "risk_pct": 4.5,
+        "reward_pct": 23.8,
+        "rr_ratio": 5.3
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 47.8,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 1.5
+    },
+    {
+      "symbol": "CUMMINSIND",
+      "name": "Cummins India Ltd.",
+      "sector": "Capital Goods",
+      "current_price": 4251.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 4183.3,
+        "high": 4183.3,
+        "score": 2.5,
+        "touches": 2,
+        "last_touch": "2025-11-23",
+        "distance_pct": 1.59,
+        "backtest": {
+          "wins": 2,
+          "total": 2,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 52.9,
+        "roe": 27.8,
+        "de": 0.45,
+        "mcap_cr": 117838.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 6100.0,
+      "week_52_low": 3883.1,
+      "dma_200": 5024.49,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 4057.8,
+        "target": 3080.0,
+        "risk_pct": 4.5,
+        "reward_pct": -27.5,
+        "rr_ratio": -6.1
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 46.7,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 9.5
+    },
+    {
+      "symbol": "GRAVITA",
+      "name": "Gravita India Ltd.",
+      "sector": "Metals & Mining",
+      "current_price": 1494.5,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1434.0,
+        "high": 1460.0,
+        "score": 4,
+        "touches": 5,
+        "last_touch": "2026-11-25",
+        "distance_pct": 2.31,
+        "backtest": {
+          "wins": 5,
+          "total": 5,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 27.4,
+        "roe": 16.2,
+        "de": 32.91,
+        "mcap_cr": 10888.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1913.6,
+      "week_52_low": 1266.9,
+      "dma_200": 1596.93,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 1390.98,
+        "target": 1886.66,
+        "risk_pct": 6.9,
+        "reward_pct": 26.2,
+        "rr_ratio": 3.8
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 50.0,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 18.0
+    },
+    {
+      "symbol": "HEXT",
+      "name": "Hexaware Technologies Ltd.",
+      "sector": "Information Technology",
+      "current_price": 487.65,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 472.0,
+        "high": 476.25,
+        "score": 3,
+        "touches": 4,
+        "last_touch": "2026-10-04",
+        "distance_pct": 2.34,
+        "backtest": {
+          "wins": 4,
+          "total": 4,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 21.4,
+        "roe": 20.8,
+        "de": 9.04,
+        "mcap_cr": 29807.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 805.0,
+      "week_52_low": 400.2,
+      "dma_200": 508.48,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 457.84,
+        "target": 805.88,
+        "risk_pct": 6.1,
+        "reward_pct": 65.3,
+        "rr_ratio": 10.7
+      },
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 42.5,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 21.9
+    },
+    {
+      "symbol": "GILLETTE",
+      "name": "Gillette India Ltd.",
+      "sector": "Fast Moving Consumer Goods",
+      "current_price": 7383.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 7206.0,
+        "high": 7206.0,
+        "score": 2,
+        "touches": 2,
+        "last_touch": "2026-03-29",
+        "distance_pct": 2.4,
+        "backtest": {
+          "wins": 2,
+          "total": 2,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 35.8,
+        "roe": 61.1,
+        "de": 0.0,
+        "mcap_cr": 24058.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 8925.0,
+      "week_52_low": 6860.0,
+      "dma_200": 7608.52,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 6989.82,
+        "target": 8071.5,
+        "risk_pct": 5.3,
+        "reward_pct": 9.3,
+        "rr_ratio": 1.8
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 60.9,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 7.6
+    },
+    {
+      "symbol": "POWERINDIA",
+      "name": "Hitachi Energy India Ltd.",
+      "sector": "Capital Goods",
+      "current_price": 30450.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 30400.0,
+        "high": 30470.0,
+        "score": 4.5,
+        "touches": 4,
+        "last_touch": "2026-08-02",
+        "distance_pct": 0.05,
+        "backtest": {
+          "wins": 4,
+          "total": 4,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 112.7,
+        "roe": 23.3,
+        "de": 1.45,
+        "mcap_cr": 135723.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 38785.0,
+      "week_52_low": 16111.0,
+      "dma_200": 31021.98,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 29488.0,
+        "target": 20519.2,
+        "risk_pct": 3.2,
+        "reward_pct": -32.6,
+        "rr_ratio": -10.2
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 25.8,
+      "confidence": "LOW",
+      "near_52w_low_pct": 89.0
+    },
+    {
+      "symbol": "ANANTRAJ",
+      "name": "Anant Raj Ltd.",
+      "sector": "Realty",
+      "current_price": 448.4,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 438.45,
+        "high": 447.35,
+        "score": 4,
+        "touches": 4,
+        "last_touch": "2026-11-22",
+        "distance_pct": 0.23,
+        "backtest": {
+          "wins": 4,
+          "total": 4,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 26.6,
+        "roe": 11.4,
+        "de": 12.61,
+        "mcap_cr": 16137.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 649.0,
+      "week_52_low": 403.0,
+      "dma_200": 530.03,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 425.3,
+        "target": 646.56,
+        "risk_pct": 5.2,
+        "reward_pct": 44.2,
+        "rr_ratio": 8.5
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 38.6,
+      "confidence": "LOW",
+      "near_52w_low_pct": 11.3
+    },
+    {
+      "symbol": "CENTRALBK",
+      "name": "Central Bank of India",
+      "sector": "Financial Services",
+      "current_price": 35.6,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 35.0,
+        "high": 36.37,
+        "score": 3,
+        "touches": 8,
+        "last_touch": "2026-02-01",
+        "distance_pct": 0.29,
+        "backtest": {
+          "wins": 8,
+          "total": 8,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 6.6,
+        "roe": 12.0,
+        "de": null,
+        "mcap_cr": 32223.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 40.92,
+      "week_52_low": 28.26,
+      "dma_200": 32.7,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 33.95,
+        "target": 32.22,
+        "risk_pct": 4.6,
+        "reward_pct": -9.5,
+        "rr_ratio": -2.1
+      },
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 38.0,
+      "confidence": "LOW",
+      "near_52w_low_pct": 26.0
+    },
+    {
+      "symbol": "ATGL",
+      "name": "Adani Total Gas Ltd.",
+      "sector": "Oil Gas & Consumable Fuels",
+      "current_price": 538.1,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 532.6,
+        "high": 532.6,
+        "score": 2,
+        "touches": 2,
+        "last_touch": "2025-03-02",
+        "distance_pct": 1.02,
+        "backtest": {
+          "wins": 2,
+          "total": 2,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 92.3,
+        "roe": 13.3,
+        "de": 52.96,
+        "mcap_cr": 59181.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 859.85,
+      "week_52_low": 462.8,
+      "dma_200": 614.75,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 516.62,
+        "target": 682.12,
+        "risk_pct": 4.0,
+        "reward_pct": 26.8,
+        "rr_ratio": 6.7
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 31.1,
+      "confidence": "LOW",
+      "near_52w_low_pct": 16.3
+    },
+    {
+      "symbol": "CANFINHOME",
+      "name": "Can Fin Homes Ltd.",
+      "sector": "Financial Services",
+      "current_price": 764.2,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 754.8,
+        "high": 754.8,
+        "score": 2,
+        "touches": 2,
+        "last_touch": "2025-06-22",
+        "distance_pct": 1.23,
+        "backtest": {
+          "wins": 2,
+          "total": 2,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 8.8,
+        "roe": 19.4,
+        "de": 608.66,
+        "mcap_cr": 10176.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 971.5,
+      "week_52_low": 693.0,
+      "dma_200": 817.26,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 732.16,
+        "target": 817.75,
+        "risk_pct": 4.2,
+        "reward_pct": 7.0,
+        "rr_ratio": 1.7
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 45.1,
+      "confidence": "LOW",
+      "near_52w_low_pct": 10.3
+    },
+    {
+      "symbol": "HBLENGINE",
+      "name": "HBL Engineering Ltd.",
+      "sector": "Capital Goods",
+      "current_price": 745.3,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 726.35,
+        "high": 736.0,
+        "score": 3,
+        "touches": 5,
+        "last_touch": "2026-11-29",
+        "distance_pct": 1.25,
+        "backtest": {
+          "wins": 5,
+          "total": 5,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 35.2,
+        "roe": 26.2,
+        "de": 2.34,
+        "mcap_cr": 20659.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 984.9,
+      "week_52_low": 613.0,
+      "dma_200": 748.26,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 704.56,
+        "target": 838.16,
+        "risk_pct": 5.5,
+        "reward_pct": 12.5,
+        "rr_ratio": 2.3
+      },
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 39.3,
+      "confidence": "LOW",
+      "near_52w_low_pct": 21.6
+    },
+    {
+      "symbol": "EIHOTEL",
+      "name": "EIH Ltd.",
+      "sector": "Consumer Services",
+      "current_price": 363.15,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 351.85,
+        "high": 358.0,
+        "score": 2,
+        "touches": 5,
+        "last_touch": "2025-12-17",
+        "distance_pct": 1.42,
+        "backtest": {
+          "wins": 4,
+          "total": 5,
+          "win_rate": 80.0
+        }
+      },
+      "fundamentals": {
+        "pe": 30.7,
+        "roe": 14.7,
+        "de": 5.28,
+        "mcap_cr": 22710.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 378.25,
+      "week_52_low": 271.15,
+      "dma_200": 313.65,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 341.29,
+        "target": 319.9,
+        "risk_pct": 6.0,
+        "reward_pct": -11.9,
+        "rr_ratio": -2.0
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 58.6,
+      "confidence": "LOW",
+      "near_52w_low_pct": 33.9
+    },
+    {
+      "symbol": "GRSE",
+      "name": "Garden Reach Shipbuilders & Engineers Ltd.",
+      "sector": "Capital Goods",
+      "current_price": 2223.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 2168.6,
+        "high": 2188.8,
+        "score": 3.5,
+        "touches": 4,
+        "last_touch": "2026-02-01",
+        "distance_pct": 1.54,
+        "backtest": {
+          "wins": 4,
+          "total": 4,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 31.1,
+        "roe": 31.5,
+        "de": 1.42,
+        "mcap_cr": 25465.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 3339.0,
+      "week_52_low": 1842.0,
+      "dma_200": 2458.14,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 2103.54,
+        "target": 2957.15,
+        "risk_pct": 5.4,
+        "reward_pct": 33.0,
+        "rr_ratio": 6.1
+      },
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 30.6,
+      "confidence": "LOW",
+      "near_52w_low_pct": 20.7
+    },
+    {
+      "symbol": "AVANTIFEED",
+      "name": "Avanti Feeds Ltd.",
+      "sector": "Fast Moving Consumer Goods",
+      "current_price": 718.95,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 700.2,
+        "high": 700.2,
+        "score": 2.5,
+        "touches": 2,
+        "last_touch": "2025-06-29",
+        "distance_pct": 2.61,
+        "backtest": {
+          "wins": 1,
+          "total": 2,
+          "win_rate": 50.0
+        }
+      },
+      "fundamentals": {
+        "pe": 20.9,
+        "roe": 13.7,
+        "de": 0.33,
+        "mcap_cr": 9795.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 1593.8,
+      "week_52_low": 655.3,
+      "dma_200": 986.93,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 679.19,
+        "target": 798.0,
+        "risk_pct": 5.5,
+        "reward_pct": 11.0,
+        "rr_ratio": 2.0
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 37.2,
+      "confidence": "LOW",
+      "near_52w_low_pct": 9.7
+    },
+    {
+      "symbol": "EXIDEIND",
+      "name": "Exide Industries Ltd.",
+      "sector": "Automobile and Auto Components",
+      "current_price": 388.35,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 370.1,
+        "high": 377.7,
+        "score": 4,
+        "touches": 7,
+        "last_touch": "2026-06-28",
+        "distance_pct": 2.74,
+        "backtest": {
+          "wins": 7,
+          "total": 7,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 31.5,
+        "roe": 7.3,
+        "de": 11.65,
+        "mcap_cr": 33010.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 496.4,
+      "week_52_low": 287.0,
+      "dma_200": 383.34,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 359.0,
+        "target": 412.68,
+        "risk_pct": 7.6,
+        "reward_pct": 6.3,
+        "rr_ratio": 0.8
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 37.4,
+      "confidence": "LOW",
+      "near_52w_low_pct": 35.3
+    },
+    {
+      "symbol": "BIOCON",
+      "name": "Biocon Ltd.",
+      "sector": "Healthcare",
+      "current_price": 406.8,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 394.85,
+        "high": 394.85,
+        "score": 3,
+        "touches": 2,
+        "last_touch": "2026-07-12",
+        "distance_pct": 2.94,
+        "backtest": {
+          "wins": 2,
+          "total": 2,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 136.5,
+        "roe": 1.0,
+        "de": 42.25,
+        "mcap_cr": 66624.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 447.15,
+      "week_52_low": 318.4,
+      "dma_200": 390.34,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 383.0,
+        "target": 374.65,
+        "risk_pct": 5.8,
+        "reward_pct": -7.9,
+        "rr_ratio": -1.4
+      },
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 37.0,
+      "confidence": "LOW",
+      "near_52w_low_pct": 27.8
+    }
+  ],
+  "near_resistance": [
+    {
+      "symbol": "LT",
+      "name": "Larsen & Toubro",
+      "sector": "Capital Goods",
+      "current_price": 4163.5,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 4062.6,
+        "high": 4272.3,
+        "score": 4.5,
+        "touches": 16,
+        "last_touch": "2026-11-15",
+        "distance_pct": 0.05,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 32.1,
+        "roe": 17.9,
+        "de": 105.29,
+        "mcap_cr": 572851.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 4440.0,
+      "week_52_low": 3288.1,
+      "dma_200": 3950.29,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 57.7,
+      "near_52w_low_pct": 26.6
+    },
+    {
+      "symbol": "BRITANNIA",
+      "name": "Britannia Industries",
+      "sector": "FMCG",
+      "current_price": 4959.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 4964.0,
+        "high": 5098.3,
+        "score": 4.0,
+        "touches": 3,
+        "last_touch": "2026-11-05",
+        "distance_pct": 0.1,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 45.1,
+        "roe": 66.7,
+        "de": 61.04,
+        "mcap_cr": 119447.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 6271.0,
+      "week_52_low": 4499.9,
+      "dma_200": 5278.67,
+      "is_above_200dma": false,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 53.0,
+      "near_52w_low_pct": 10.2
+    },
+    {
+      "symbol": "NESTLEIND",
+      "name": "Nestle India",
+      "sector": "FMCG",
+      "current_price": 1287.7,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1289.3,
+        "high": 1385.9,
+        "score": 4,
+        "touches": 9,
+        "last_touch": "2026-11-25",
+        "distance_pct": 0.12,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 60.9,
+        "roe": 79.9,
+        "de": 8.04,
+        "mcap_cr": 248309.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1553.0,
+      "week_52_low": 1147.4,
+      "dma_200": 1358.86,
+      "is_above_200dma": false,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 56.0,
+      "near_52w_low_pct": 12.2
+    },
+    {
+      "symbol": "SBILIFE",
+      "name": "SBI Life Insurance",
+      "sector": "Insurance",
+      "current_price": 1787.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1700.4,
+        "high": 1769.5,
+        "score": 3,
+        "touches": 13,
+        "last_touch": "2026-06-14",
+        "distance_pct": 0.98,
+        "backtest": {
+          "wins": 12,
+          "total": 13,
+          "win_rate": 92.3
+        }
+      },
+      "fundamentals": {
+        "pe": 67.7,
+        "roe": 13.7,
+        "de": null,
+        "mcap_cr": 179317.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 2132.0,
+      "week_52_low": 1607.7,
+      "dma_200": 1813.02,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 1649.39,
+        "target": 1899.72,
+        "risk_pct": 7.7,
+        "reward_pct": 6.3,
+        "rr_ratio": 0.8
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 54.8,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 11.2
+    },
+    {
+      "symbol": "COALINDIA",
+      "name": "Coal India",
+      "sector": "Mining",
+      "current_price": 389.55,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 379.95,
+        "high": 383.5,
+        "score": 4,
+        "touches": 6,
+        "last_touch": "2026-11-24",
+        "distance_pct": 1.55,
+        "backtest": {
+          "wins": 3,
+          "total": 6,
+          "win_rate": 50.0
+        }
+      },
+      "fundamentals": {
+        "pe": 7.2,
+        "roe": 28.3,
+        "de": 12.02,
+        "mcap_cr": 240069.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 491.25,
+      "week_52_low": 378.35,
+      "dma_200": 428.52,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 368.55,
+        "target": 403.38,
+        "risk_pct": 5.4,
+        "reward_pct": 3.5,
+        "rr_ratio": 0.6
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 58.1,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 3.0
+    },
+    {
+      "symbol": "MARUTI",
+      "name": "Maruti Suzuki",
+      "sector": "Auto",
+      "current_price": 13750.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 13797.0,
+        "high": 13976.0,
+        "score": 3.0,
+        "touches": 3,
+        "last_touch": "2026-05-03",
+        "distance_pct": 0.34,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 32.1,
+        "roe": 12.9,
+        "de": 0.08,
+        "mcap_cr": 432304.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 17370.0,
+      "week_52_low": 10985.0,
+      "dma_200": 13148.8,
+      "is_above_200dma": true,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 39.5,
+      "near_52w_low_pct": 25.2
+    },
+    {
+      "symbol": "TATACONSUM",
+      "name": "Tata Consumer",
+      "sector": "FMCG",
+      "current_price": 1146.1,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1131.9,
+        "high": 1135.6,
+        "score": 2,
+        "touches": 4,
+        "last_touch": "2026-05-06",
+        "distance_pct": 0.92,
+        "backtest": {
+          "wins": 4,
+          "total": 4,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 66.8,
+        "roe": 7.6,
+        "de": 10.77,
+        "mcap_cr": 113431.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1282.7,
+      "week_52_low": 916.0,
+      "dma_200": 1087.89,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 1097.94,
+        "target": 1195.89,
+        "risk_pct": 4.2,
+        "reward_pct": 4.3,
+        "rr_ratio": 1.0
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 56.9,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 25.1
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "name": "Bharti Airtel",
+      "sector": "Telecom",
+      "current_price": 2024.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 2031.0,
+        "high": 2057.0,
+        "score": 4,
+        "touches": 6,
+        "last_touch": "2026-08-09",
+        "distance_pct": 0.35,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 39.9,
+        "roe": 21.4,
+        "de": 100.02,
+        "mcap_cr": 1262864.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 2172.9,
+      "week_52_low": 1726.3,
+      "dma_200": 1900.37,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 63.0,
+      "near_52w_low_pct": 17.2
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "name": "Hero MotoCorp",
+      "sector": "Auto",
+      "current_price": 5502.5,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 5448.5,
+        "high": 5524.5,
+        "score": 4.5,
+        "touches": 6,
+        "last_touch": "2026-09-22",
+        "distance_pct": 0.35,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 18.4,
+        "roe": 26.9,
+        "de": 6.01,
+        "mcap_cr": 110139.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 6049.0,
+      "week_52_low": 4671.5,
+      "dma_200": 5249.75,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 52.0,
+      "near_52w_low_pct": 17.8
+    },
+    {
+      "symbol": "CIPLA",
+      "name": "Cipla",
+      "sector": "Pharma",
+      "current_price": 1496.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1451.2,
+        "high": 1490.3,
+        "score": 3,
+        "touches": 10,
+        "last_touch": "2025-12-09",
+        "distance_pct": 0.38,
+        "backtest": {
+          "wins": 4,
+          "total": 10,
+          "win_rate": 40.0
+        }
+      },
+      "fundamentals": {
+        "pe": 41.7,
+        "roe": 8.3,
+        "de": 1.97,
+        "mcap_cr": 120861.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1539.7,
+      "week_52_low": 1165.7,
+      "dma_200": 1375.55,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 1407.66,
+        "target": 1537.82,
+        "risk_pct": 5.9,
+        "reward_pct": 2.8,
+        "rr_ratio": 0.5
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 58.2,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 28.3
+    },
+    {
+      "symbol": "RELIANCE",
+      "name": "Reliance Industries",
+      "sector": "Energy",
+      "current_price": 1284.7,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1249.8,
+        "high": 1307.0,
+        "score": 4,
+        "touches": 9,
+        "last_touch": "2026-07-26",
+        "distance_pct": 0.78,
+        "backtest": {
+          "wins": 7,
+          "total": 9,
+          "win_rate": 77.8
+        }
+      },
+      "fundamentals": {
+        "pe": 21.2,
+        "roe": 8.8,
+        "de": 44.33,
+        "mcap_cr": 1738517.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1611.8,
+      "week_52_low": 1152.2,
+      "dma_200": 1315.31,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 1212.31,
+        "target": 1327.05,
+        "risk_pct": 5.6,
+        "reward_pct": 3.3,
+        "rr_ratio": 0.6
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 48.8,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 11.5
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "name": "Bajaj Finance",
+      "sector": "Finance",
+      "current_price": 1096.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1102.5,
+        "high": 1107.0,
+        "score": 4.0,
+        "touches": 3,
+        "last_touch": "2026-08-26",
+        "distance_pct": 0.59,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 31.5,
+        "roe": 19.0,
+        "de": 342.42,
+        "mcap_cr": 694650.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1176.4,
+      "week_52_low": 787.9,
+      "dma_200": 990.31,
+      "is_above_200dma": true,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 53.2,
+      "near_52w_low_pct": 39.1
+    },
+    {
+      "symbol": "DRREDDY",
+      "name": "Dr Reddy's Labs",
+      "sector": "Pharma",
+      "current_price": 1367.8,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1375.9,
+        "high": 1414.9,
+        "score": 4.5,
+        "touches": 8,
+        "last_touch": "2026-06-28",
+        "distance_pct": 0.59,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 40.4,
+        "roe": 7.3,
+        "de": 18.57,
+        "mcap_cr": 114032.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1452.3,
+      "week_52_low": 1101.0,
+      "dma_200": 1269.31,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 47.7,
+      "near_52w_low_pct": 24.2
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "name": "UltraTech Cement",
+      "sector": "Cement",
+      "current_price": 12200.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 11940.0,
+        "high": 12075.0,
+        "score": 2.0,
+        "touches": 3,
+        "last_touch": "2025-10-07",
+        "distance_pct": 1.02,
+        "backtest": {
+          "wins": 3,
+          "total": 3,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 41.3,
+        "roe": 11.5,
+        "de": 37.69,
+        "mcap_cr": 358759.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 13110.0,
+      "week_52_low": 10325.0,
+      "dma_200": 11584.88,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 11581.8,
+        "target": 13065.0,
+        "risk_pct": 5.1,
+        "reward_pct": 7.1,
+        "rr_ratio": 1.4
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 54.1,
+      "confidence": "LOW",
+      "near_52w_low_pct": 18.2
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "name": "Hindustan Unilever",
+      "sector": "FMCG",
+      "current_price": 2198.8,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 2114.2,
+        "high": 2150.0,
+        "score": 4,
+        "touches": 5,
+        "last_touch": "2026-06-29",
+        "distance_pct": 2.22,
+        "backtest": {
+          "wins": 4,
+          "total": 5,
+          "win_rate": 80.0
+        }
+      },
+      "fundamentals": {
+        "pe": 48.3,
+        "roe": 21.6,
+        "de": 3.4,
+        "mcap_cr": 516628.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 2479.6,
+      "week_52_low": 1758.2,
+      "dma_200": 2099.03,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 2050.77,
+        "target": 2229.05,
+        "risk_pct": 6.7,
+        "reward_pct": 1.4,
+        "rr_ratio": 0.2
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 53.8,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 25.1
+    },
+    {
+      "symbol": "EICHERMOT",
+      "name": "Eicher Motors",
+      "sector": "Auto",
+      "current_price": 8301.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 8165.0,
+        "high": 8360.0,
+        "score": 4,
+        "touches": 5,
+        "last_touch": "2026-11-24",
+        "distance_pct": 0.71,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 38.2,
+        "roe": 24.9,
+        "de": 1.98,
+        "mcap_cr": 227902.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 8400.0,
+      "week_52_low": 6442.0,
+      "dma_200": 7470.56,
+      "is_above_200dma": true,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 38.8,
+      "near_52w_low_pct": 28.9
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "name": "Sun Pharma",
+      "sector": "Pharma",
+      "current_price": 1927.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1910.0,
+        "high": 1984.8,
+        "score": 4,
+        "touches": 8,
+        "last_touch": "2026-11-29",
+        "distance_pct": 0.78,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 42.2,
+        "roe": 13.1,
+        "de": 3.62,
+        "mcap_cr": 462352.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 2046.9,
+      "week_52_low": 1583.7,
+      "dma_200": 1839.38,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 59.3,
+      "near_52w_low_pct": 21.7
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "name": "Adani Ports",
+      "sector": "Infrastructure",
+      "current_price": 1872.6,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1824.0,
+        "high": 1891.1,
+        "score": 4,
+        "touches": 5,
+        "last_touch": "2026-09-20",
+        "distance_pct": 0.8,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 31.3,
+        "roe": 15.6,
+        "de": 62.66,
+        "mcap_cr": 431439.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1979.0,
+      "week_52_low": 1292.0,
+      "dma_200": 1719.27,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 59.2,
+      "near_52w_low_pct": 44.9
+    },
+    {
+      "symbol": "BANKBARODA",
+      "name": "Bank of Baroda",
+      "sector": "Banking",
+      "current_price": 300.75,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 303.95,
+        "high": 303.95,
+        "score": 2,
+        "touches": 2,
+        "last_touch": "2025-12-07",
+        "distance_pct": 1.06,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 7.9,
+        "roe": 11.9,
+        "de": null,
+        "mcap_cr": 155529.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 325.5,
+      "week_52_low": 223.82,
+      "dma_200": 261.05,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 51.3,
+      "near_52w_low_pct": 34.4
+    },
+    {
+      "symbol": "GRASIM",
+      "name": "Grasim Industries",
+      "sector": "Cement",
+      "current_price": 3156.3,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 3034.9,
+        "high": 3072.3,
+        "score": 4,
+        "touches": 4,
+        "last_touch": "2026-07-19",
+        "distance_pct": 2.66,
+        "backtest": {
+          "wins": 4,
+          "total": 4,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 43.7,
+        "roe": 6.4,
+        "de": 144.34,
+        "mcap_cr": 214088.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 3411.1,
+      "week_52_low": 2502.5,
+      "dma_200": 3026.51,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 2943.85,
+        "target": 3397.73,
+        "risk_pct": 6.7,
+        "reward_pct": 7.6,
+        "rr_ratio": 1.1
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 52.6,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 26.1
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "name": "JSW Steel",
+      "sector": "Metals",
+      "current_price": 1307.2,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1284.7,
+        "high": 1370.0,
+        "score": 4,
+        "touches": 10,
+        "last_touch": "2026-11-08",
+        "distance_pct": 1.43,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 11.2,
+        "roe": 31.9,
+        "de": 61.53,
+        "mcap_cr": 319203.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 1370.0,
+      "week_52_low": 1073.2,
+      "dma_200": 1262.65,
+      "is_above_200dma": true,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 52.6,
+      "near_52w_low_pct": 21.8
+    },
+    {
+      "symbol": "M&M",
+      "name": "Mahindra & Mahindra",
+      "sector": "Auto",
+      "current_price": 3480.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 3534.6,
+        "high": 3570.0,
+        "score": 4,
+        "touches": 4,
+        "last_touch": "2026-11-22",
+        "distance_pct": 1.57,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 20.0,
+        "roe": 20.1,
+        "de": 133.32,
+        "mcap_cr": 417865.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 3839.9,
+      "week_52_low": 2744.3,
+      "dma_200": 3171.55,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 43.5,
+      "near_52w_low_pct": 26.8
+    },
+    {
+      "symbol": "CANBK",
+      "name": "Canara Bank",
+      "sector": "Banking",
+      "current_price": 136.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 138.26,
+        "high": 140.3,
+        "score": 4,
+        "touches": 4,
+        "last_touch": "2026-11-22",
+        "distance_pct": 1.66,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 6.1,
+        "roe": 15.1,
+        "de": null,
+        "mcap_cr": 123361.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 162.89,
+      "week_52_low": 114.63,
+      "dma_200": 130.52,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 37.0,
+      "near_52w_low_pct": 18.6
+    },
+    {
+      "symbol": "POWERGRID",
+      "name": "Power Grid Corp",
+      "sector": "Energy",
+      "current_price": 265.45,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 261.7,
+        "high": 264.65,
+        "score": 2.5,
+        "touches": 3,
+        "last_touch": "2026-09-06",
+        "distance_pct": 0.3,
+        "backtest": {
+          "wins": 2,
+          "total": 3,
+          "win_rate": 66.7
+        }
+      },
+      "fundamentals": {
+        "pe": 14.9,
+        "roe": 15.7,
+        "de": 145.8,
+        "mcap_cr": 246885.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 324.95,
+      "week_52_low": 242.3,
+      "dma_200": 281.24,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 253.85,
+        "target": 297.6,
+        "risk_pct": 4.4,
+        "reward_pct": 12.1,
+        "rr_ratio": 2.7
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 47.3,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 9.6
+    },
+    {
+      "symbol": "LTIM",
+      "name": "LTIMindtree",
+      "sector": "IT",
+      "current_price": 4435.0,
+      "day_change_pct": -1.0,
+      "zone": {
+        "low": 4515.6,
+        "high": 4515.6,
+        "score": 3.5,
+        "touches": 2,
+        "last_touch": "2026-11-08",
+        "distance_pct": 1.82,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": null,
+        "roe": null,
+        "de": null,
+        "mcap_cr": null
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 6429.5,
+      "week_52_low": 3528.0,
+      "dma_200": 4253.05,
+      "is_above_200dma": true,
+      "vol_signal": "\u2191 Caution",
+      "near_52w_low_pct": 25.7
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "name": "Asian Paints",
+      "sector": "Consumer",
+      "current_price": 2616.6,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 2579.9,
+        "high": 2579.9,
+        "score": 3.5,
+        "touches": 2,
+        "last_touch": "2026-07-19",
+        "distance_pct": 1.4,
+        "backtest": {
+          "wins": 2,
+          "total": 2,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 51.9,
+        "roe": 23.0,
+        "de": 20.51,
+        "mcap_cr": 250792.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 2914.5,
+      "week_52_low": 2115.0,
+      "dma_200": 2519.91,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 2502.5,
+        "target": 2878.47,
+        "risk_pct": 4.4,
+        "reward_pct": 10.0,
+        "rr_ratio": 2.3
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 46.8,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 23.7
+    },
+    {
+      "symbol": "WIPRO",
+      "name": "Wipro",
+      "sector": "IT",
+      "current_price": 197.74,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 202.0,
+        "high": 205.95,
+        "score": 3.5,
+        "touches": 3,
+        "last_touch": "2026-11-15",
+        "distance_pct": 2.15,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 15.5,
+        "roe": 15.9,
+        "de": 27.75,
+        "mcap_cr": 195651.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 273.1,
+      "week_52_low": 156.79,
+      "dma_200": 186.97,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 45.4,
+      "near_52w_low_pct": 26.1
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "name": "HDFC Life Insurance",
+      "sector": "Insurance",
+      "current_price": 591.85,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 578.4,
+        "high": 600.35,
+        "score": 3,
+        "touches": 6,
+        "last_touch": "2026-04-29",
+        "distance_pct": 0.23,
+        "backtest": {
+          "wins": 5,
+          "total": 6,
+          "win_rate": 83.3
+        }
+      },
+      "fundamentals": {
+        "pe": 62.5,
+        "roe": 11.3,
+        "de": 15.92,
+        "mcap_cr": 128570.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 782.2,
+      "week_52_low": 508.05,
+      "dma_200": 579.28,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 561.05,
+        "target": 566.04,
+        "risk_pct": 5.2,
+        "reward_pct": -4.4,
+        "rr_ratio": -0.8
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 46.7,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 16.5
+    },
+    {
+      "symbol": "BPCL",
+      "name": "Bharat Petroleum",
+      "sector": "Energy",
+      "current_price": 305.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 296.0,
+        "high": 307.15,
+        "score": 4.5,
+        "touches": 9,
+        "last_touch": "2026-09-10",
+        "distance_pct": 0.7,
+        "backtest": {
+          "wins": 9,
+          "total": 9,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 8.2,
+        "roe": 16.2,
+        "de": 62.16,
+        "mcap_cr": 132324.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 391.65,
+      "week_52_low": 266.6,
+      "dma_200": 307.69,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 287.12,
+        "target": 324.2,
+        "risk_pct": 5.9,
+        "reward_pct": 6.3,
+        "rr_ratio": 1.1
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 45.8,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 14.4
+    },
+    {
+      "symbol": "ITC",
+      "name": "ITC",
+      "sector": "FMCG",
+      "current_price": 305.5,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 300.1,
+        "high": 302.0,
+        "score": 3.0,
+        "touches": 3,
+        "last_touch": "2026-05-11",
+        "distance_pct": 1.15,
+        "backtest": {
+          "wins": 3,
+          "total": 3,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 20.4,
+        "roe": 26.8,
+        "de": 0.68,
+        "mcap_cr": 382874.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 409.5,
+      "week_52_low": 252.8,
+      "dma_200": 287.4,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 291.1,
+        "target": 315.77,
+        "risk_pct": 4.7,
+        "reward_pct": 3.4,
+        "rr_ratio": 0.7
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 50.7,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 20.8
+    },
+    {
+      "symbol": "IDFCFIRSTB",
+      "name": "IDFC First Bank",
+      "sector": "Banking",
+      "current_price": 83.83,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 82.5,
+        "high": 83.61,
+        "score": 2.5,
+        "touches": 3,
+        "last_touch": "2026-08-30",
+        "distance_pct": 0.26,
+        "backtest": {
+          "wins": 0,
+          "total": 3,
+          "win_rate": 0.0
+        }
+      },
+      "fundamentals": {
+        "pe": 24.4,
+        "roe": 6.3,
+        "de": null,
+        "mcap_cr": 72339.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 89.61,
+      "week_52_low": 58.08,
+      "dma_200": 76.83,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 80.02,
+        "target": 87.84,
+        "risk_pct": 4.5,
+        "reward_pct": 4.8,
+        "rr_ratio": 1.1
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 50.5,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 44.3
+    },
+    {
+      "symbol": "TATASTEEL",
+      "name": "Tata Steel",
+      "sector": "Metals",
+      "current_price": 161.3,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 156.7,
+        "high": 160.06,
+        "score": 4,
+        "touches": 4,
+        "last_touch": "2026-11-24",
+        "distance_pct": 0.77,
+        "backtest": {
+          "wins": 3,
+          "total": 4,
+          "win_rate": 75.0
+        }
+      },
+      "fundamentals": {
+        "pe": 17.5,
+        "roe": 11.7,
+        "de": 96.86,
+        "mcap_cr": 201171.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 224.4,
+      "week_52_low": 156.7,
+      "dma_200": 190.57,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 152.0,
+        "target": 193.17,
+        "risk_pct": 5.8,
+        "reward_pct": 19.8,
+        "rr_ratio": 3.4
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 51.7,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 2.9
+    },
+    {
+      "symbol": "FEDERALBNK",
+      "name": "Federal Bank",
+      "sector": "Banking",
+      "current_price": 345.9,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 355.5,
+        "high": 355.5,
+        "score": 3,
+        "touches": 2,
+        "last_touch": "2026-10-18",
+        "distance_pct": 2.78,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 16.9,
+        "roe": 13.3,
+        "de": null,
+        "mcap_cr": 85469.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 378.05,
+      "week_52_low": 242.3,
+      "dma_200": 322.2,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 59.7,
+      "near_52w_low_pct": 42.8
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "name": "Bajaj Finserv",
+      "sector": "Finance",
+      "current_price": 1865.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1822.0,
+        "high": 1823.5,
+        "score": 3,
+        "touches": 2,
+        "last_touch": "2026-07-16",
+        "distance_pct": 2.23,
+        "backtest": {
+          "wins": 2,
+          "total": 2,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 28.2,
+        "roe": 15.2,
+        "de": 281.69,
+        "mcap_cr": 298446.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 2118.5,
+      "week_52_low": 1597.0,
+      "dma_200": 1832.05,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 1767.34,
+        "target": 2079.39,
+        "risk_pct": 5.2,
+        "reward_pct": 11.5,
+        "rr_ratio": 2.2
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 44.8,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 16.8
+    },
+    {
+      "symbol": "UNIONBANK",
+      "name": "Union Bank",
+      "sector": "Banking",
+      "current_price": 213.34,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 219.72,
+        "high": 219.72,
+        "score": 3,
+        "touches": 2,
+        "last_touch": "2026-11-22",
+        "distance_pct": 2.99,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 7.4,
+        "roe": 16.3,
+        "de": null,
+        "mcap_cr": 162855.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 219.72,
+      "week_52_low": 148.12,
+      "dma_200": 180.49,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 43.7,
+      "near_52w_low_pct": 44.0
+    },
+    {
+      "symbol": "ABSLAMC",
+      "name": "Aditya Birla Sun Life AMC Ltd.",
+      "sector": "Financial Services",
+      "current_price": 895.4,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 881.6,
+        "high": 908.0,
+        "score": 3.5,
+        "touches": 7,
+        "last_touch": "2025-10-12",
+        "distance_pct": 0.01,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 26.5,
+        "roe": 26.5,
+        "de": 1.56,
+        "mcap_cr": 25925.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 1224.9,
+      "week_52_low": 739.6,
+      "dma_200": 1004.58,
+      "is_above_200dma": false,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 40.0,
+      "near_52w_low_pct": 21.1
+    },
+    {
+      "symbol": "GESHIP",
+      "name": "Great Eastern Shipping Co. Ltd.",
+      "sector": "Services",
+      "current_price": 1582.9,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1583.0,
+        "high": 1598.9,
+        "score": 4.5,
+        "touches": 4,
+        "last_touch": "2026-10-04",
+        "distance_pct": 0.01,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 4.9,
+        "roe": 26.0,
+        "de": 4.4,
+        "mcap_cr": 21014.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 1798.0,
+      "week_52_low": 1065.0,
+      "dma_200": 1457.66,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 48.5,
+      "near_52w_low_pct": 48.6
+    },
+    {
+      "symbol": "EMAMILTD",
+      "name": "Emami Ltd.",
+      "sector": "Fast Moving Consumer Goods",
+      "current_price": 407.8,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 407.65,
+        "high": 413.5,
+        "score": 3.5,
+        "touches": 3,
+        "last_touch": "2026-09-27",
+        "distance_pct": 0.04,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 23.9,
+        "roe": 25.5,
+        "de": 7.89,
+        "mcap_cr": 17503.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 550.9,
+      "week_52_low": 357.0,
+      "dma_200": 408.14,
+      "is_above_200dma": false,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 45.9,
+      "near_52w_low_pct": 14.2
+    },
+    {
+      "symbol": "BHARTIHEXA",
+      "name": "Bharti Hexacom Ltd.",
+      "sector": "Telecommunication",
+      "current_price": 1504.9,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1430.0,
+        "high": 1477.8,
+        "score": 4,
+        "touches": 8,
+        "last_touch": "2026-08-16",
+        "distance_pct": 1.8,
+        "backtest": {
+          "wins": 7,
+          "total": 8,
+          "win_rate": 87.5
+        }
+      },
+      "fundamentals": {
+        "pe": 37.8,
+        "roe": 29.0,
+        "de": 82.41,
+        "mcap_cr": 75245.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 1850.5,
+      "week_52_low": 1359.2,
+      "dma_200": 1552.79,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 1387.1,
+        "target": 1503.98,
+        "risk_pct": 7.8,
+        "reward_pct": -0.1,
+        "rr_ratio": -0.0
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 60.6,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 10.7
+    },
+    {
+      "symbol": "CAPLIPOINT",
+      "name": "Caplin Point Laboratories Ltd.",
+      "sector": "Healthcare",
+      "current_price": 2076.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 2074.0,
+        "high": 2111.2,
+        "score": 3.5,
+        "touches": 4,
+        "last_touch": "2025-11-09",
+        "distance_pct": 0.1,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 23.0,
+        "roe": 19.6,
+        "de": 0.12,
+        "mcap_cr": 15780.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 2990.0,
+      "week_52_low": 1500.3,
+      "dma_200": 2223.66,
+      "is_above_200dma": false,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 32.1,
+      "near_52w_low_pct": 38.4
+    },
+    {
+      "symbol": "FRACTAL",
+      "name": "Fractal Analytics Ltd.",
+      "sector": "Information Technology",
+      "current_price": 851.4,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 853.2,
+        "high": 873.9,
+        "score": 4,
+        "touches": 5,
+        "last_touch": "2026-11-08",
+        "distance_pct": 0.21,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 40.4,
+        "roe": 13.6,
+        "de": 3.82,
+        "mcap_cr": 14849.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1118.0,
+      "week_52_low": 696.3,
+      "dma_200": 842.82,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 48.5,
+      "near_52w_low_pct": 22.3
+    },
+    {
+      "symbol": "BALKRISIND",
+      "name": "Balkrishna Industries Ltd.",
+      "sector": "Automobile and Auto Components",
+      "current_price": 2357.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 2152.05,
+        "high": 2290.0,
+        "score": 3.5,
+        "touches": 11,
+        "last_touch": "2026-02-01",
+        "distance_pct": 2.84,
+        "backtest": {
+          "wins": 11,
+          "total": 11,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 32.0,
+        "roe": 12.9,
+        "de": 51.88,
+        "mcap_cr": 45565.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 2775.0,
+      "week_52_low": 1964.7,
+      "dma_200": 2228.07,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 2087.49,
+        "target": 2399.44,
+        "risk_pct": 11.4,
+        "reward_pct": 1.8,
+        "rr_ratio": 0.2
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 54.6,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 20.0
+    },
+    {
+      "symbol": "FINCABLES",
+      "name": "Finolex Cables Ltd.",
+      "sector": "Capital Goods",
+      "current_price": 1194.3,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1172.8,
+        "high": 1203.9,
+        "score": 4.5,
+        "touches": 4,
+        "last_touch": "2026-06-21",
+        "distance_pct": 0.25,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 19.7,
+        "roe": 14.9,
+        "de": 0.42,
+        "mcap_cr": 18266.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 1499.0,
+      "week_52_low": 700.8,
+      "dma_200": 1114.4,
+      "is_above_200dma": true,
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 34.5,
+      "near_52w_low_pct": 70.4
+    },
+    {
+      "symbol": "AMBER",
+      "name": "Amber Enterprises India Ltd.",
+      "sector": "Consumer Durables",
+      "current_price": 6804.5,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 6736.5,
+        "high": 6801.0,
+        "score": 3,
+        "touches": 4,
+        "last_touch": "2025-11-09",
+        "distance_pct": 0.05,
+        "backtest": {
+          "wins": 4,
+          "total": 4,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 496.0,
+        "roe": 1.9,
+        "de": 80.78,
+        "mcap_cr": 24017.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 8974.0,
+      "week_52_low": 5400.5,
+      "dma_200": 7227.84,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 6534.4,
+        "target": 8161.2,
+        "risk_pct": 4.0,
+        "reward_pct": 19.9,
+        "rr_ratio": 5.0
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 21.0,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 26.0
+    },
+    {
+      "symbol": "ABBOTINDIA",
+      "name": "Abbott India Ltd.",
+      "sector": "Healthcare",
+      "current_price": 27345.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 27450.0,
+        "high": 29250.0,
+        "score": 4.5,
+        "touches": 12,
+        "last_touch": "2026-11-03",
+        "distance_pct": 0.38,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 36.0,
+        "roe": 39.9,
+        "de": 3.61,
+        "mcap_cr": 58106.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 29250.0,
+      "week_52_low": 24650.0,
+      "dma_200": 26587.9,
+      "is_above_200dma": true,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 52.1,
+      "near_52w_low_pct": 10.9
+    },
+    {
+      "symbol": "ABCAPITAL",
+      "name": "Aditya Birla Capital Ltd.",
+      "sector": "Financial Services",
+      "current_price": 414.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 410.05,
+        "high": 416.45,
+        "score": 2.5,
+        "touches": 3,
+        "last_touch": "2026-09-17",
+        "distance_pct": 0.39,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 24.8,
+        "roe": 11.4,
+        "de": 423.61,
+        "mcap_cr": 113422.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 430.7,
+      "week_52_low": 287.7,
+      "dma_200": 374.98,
+      "is_above_200dma": true,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 49.7,
+      "near_52w_low_pct": 43.9
+    },
+    {
+      "symbol": "ELGIEQUIP",
+      "name": "Elgi Equipments Ltd.",
+      "sector": "Capital Goods",
+      "current_price": 563.05,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 552.5,
+        "high": 575.0,
+        "score": 3,
+        "touches": 7,
+        "last_touch": "2026-04-28",
+        "distance_pct": 0.39,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 39.1,
+        "roe": 20.6,
+        "de": 19.69,
+        "mcap_cr": 17750.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 653.4,
+      "week_52_low": 408.25,
+      "dma_200": 565.82,
+      "is_above_200dma": false,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 48.8,
+      "near_52w_low_pct": 37.9
+    },
+    {
+      "symbol": "DABUR",
+      "name": "Dabur India Ltd.",
+      "sector": "Fast Moving Consumer Goods",
+      "current_price": 401.25,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 395.45,
+        "high": 402.85,
+        "score": 4.0,
+        "touches": 3,
+        "last_touch": "2026-11-04",
+        "distance_pct": 0.4,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 35.2,
+        "roe": 17.2,
+        "de": 12.18,
+        "mcap_cr": 71184.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 534.0,
+      "week_52_low": 354.3,
+      "dma_200": 419.8,
+      "is_above_200dma": false,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 42.0,
+      "near_52w_low_pct": 13.3
+    },
+    {
+      "symbol": "EXIDEIND",
+      "name": "Exide Industries Ltd.",
+      "sector": "Automobile and Auto Components",
+      "current_price": 388.35,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 370.1,
+        "high": 377.7,
+        "score": 4,
+        "touches": 7,
+        "last_touch": "2026-06-28",
+        "distance_pct": 2.74,
+        "backtest": {
+          "wins": 7,
+          "total": 7,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 31.5,
+        "roe": 7.3,
+        "de": 11.65,
+        "mcap_cr": 33010.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 496.4,
+      "week_52_low": 287.0,
+      "dma_200": 383.34,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 359.0,
+        "target": 412.68,
+        "risk_pct": 7.6,
+        "reward_pct": 6.3,
+        "rr_ratio": 0.8
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 37.4,
+      "confidence": "LOW",
+      "near_52w_low_pct": 35.3
+    },
+    {
+      "symbol": "BLUESTARCO",
+      "name": "Blue Star Ltd.",
+      "sector": "Consumer Durables",
+      "current_price": 1755.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1645.0,
+        "high": 1711.05,
+        "score": 3.5,
+        "touches": 14,
+        "last_touch": "2026-02-01",
+        "distance_pct": 2.5,
+        "backtest": {
+          "wins": 11,
+          "total": 14,
+          "win_rate": 78.6
+        }
+      },
+      "fundamentals": {
+        "pe": 67.6,
+        "roe": 16.2,
+        "de": 22.34,
+        "mcap_cr": 36082.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 2029.6,
+      "week_52_low": 1432.3,
+      "dma_200": 1655.25,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 1595.65,
+        "target": 1745.42,
+        "risk_pct": 9.1,
+        "reward_pct": -0.5,
+        "rr_ratio": -0.1
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 29.6,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 22.5
+    },
+    {
+      "symbol": "CDSL",
+      "name": "Central Depository Services (India) Ltd.",
+      "sector": "Financial Services",
+      "current_price": 1391.2,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1378.9,
+        "high": 1412.0,
+        "score": 4.5,
+        "touches": 5,
+        "last_touch": "2026-06-17",
+        "distance_pct": 0.49,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 57.6,
+        "roe": 26.4,
+        "de": 0.08,
+        "mcap_cr": 29076.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 1524.0,
+      "week_52_low": 1116.3,
+      "dma_200": 1309.98,
+      "is_above_200dma": true,
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 27.1,
+      "near_52w_low_pct": 24.6
+    },
+    {
+      "symbol": "HDFCAMC",
+      "name": "HDFC Asset Management Company Ltd.",
+      "sector": "Financial Services",
+      "current_price": 2682.5,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 2696.0,
+        "high": 2766.5,
+        "score": 4,
+        "touches": 5,
+        "last_touch": "2026-11-15",
+        "distance_pct": 0.5,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 38.7,
+        "roe": 36.4,
+        "de": null,
+        "mcap_cr": 115148.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 2901.5,
+      "week_52_low": 2205.6,
+      "dma_200": 2559.96,
+      "is_above_200dma": true,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 48.9,
+      "near_52w_low_pct": 21.6
+    },
+    {
+      "symbol": "GAIL",
+      "name": "GAIL (India) Ltd.",
+      "sector": "Oil Gas & Consumable Fuels",
+      "current_price": 201.72,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 202.79,
+        "high": 202.79,
+        "score": 2,
+        "touches": 2,
+        "last_touch": "2025-06-15",
+        "distance_pct": 0.53,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 10.6,
+        "roe": 13.6,
+        "de": 24.94,
+        "mcap_cr": 132633.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 203.0,
+      "week_52_low": 134.36,
+      "dma_200": 169.84,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 62.7,
+      "near_52w_low_pct": 50.1
+    },
+    {
+      "symbol": "ASTERDM",
+      "name": "Aster DM Quality Care Ltd.",
+      "sector": "Healthcare",
+      "current_price": 793.55,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 798.8,
+        "high": 802.8,
+        "score": 3.5,
+        "touches": 2,
+        "last_touch": "2026-11-24",
+        "distance_pct": 0.66,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 101.0,
+        "roe": 8.1,
+        "de": 64.36,
+        "mcap_cr": 69092.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 891.3,
+      "week_52_low": 519.1,
+      "dma_200": 738.7,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 49.7,
+      "near_52w_low_pct": 52.9
+    },
+    {
+      "symbol": "GMRAIRPORT",
+      "name": "GMR Airports Ltd.",
+      "sector": "Services",
+      "current_price": 96.32,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 97.0,
+        "high": 97.0,
+        "score": 2,
+        "touches": 2,
+        "last_touch": "2025-07-20",
+        "distance_pct": 0.71,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 234.9,
+        "roe": null,
+        "de": null,
+        "mcap_cr": 102687.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 115.64,
+      "week_52_low": 84.11,
+      "dma_200": 98.95,
+      "is_above_200dma": false,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 31.9,
+      "near_52w_low_pct": 14.5
+    },
+    {
+      "symbol": "ADANIGREEN",
+      "name": "Adani Green Energy Ltd.",
+      "sector": "Power",
+      "current_price": 1158.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1166.4,
+        "high": 1177.55,
+        "score": 3,
+        "touches": 4,
+        "last_touch": "2025-11-02",
+        "distance_pct": 0.73,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 104.8,
+        "roe": 7.3,
+        "de": 375.34,
+        "mcap_cr": 190743.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1631.5,
+      "week_52_low": 765.0,
+      "dma_200": 1280.93,
+      "is_above_200dma": false,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 25.4,
+      "near_52w_low_pct": 51.4
+    },
+    {
+      "symbol": "CASTROLIND",
+      "name": "Castrol India Ltd.",
+      "sector": "Oil Gas & Consumable Fuels",
+      "current_price": 193.49,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 180.5,
+        "high": 188.1,
+        "score": 4,
+        "touches": 20,
+        "last_touch": "2026-11-29",
+        "distance_pct": 2.79,
+        "backtest": {
+          "wins": 11,
+          "total": 20,
+          "win_rate": 55.0
+        }
+      },
+      "fundamentals": {
+        "pe": 19.0,
+        "roe": null,
+        "de": 2.78,
+        "mcap_cr": 19139.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 203.4,
+      "week_52_low": 170.1,
+      "dma_200": 187.25,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 175.08,
+        "target": 189.02,
+        "risk_pct": 9.5,
+        "reward_pct": -2.3,
+        "rr_ratio": -0.2
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 53.0,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 13.8
+    },
+    {
+      "symbol": "BIRET",
+      "name": "Brookfield India Real Estate Trust",
+      "sector": "Realty",
+      "current_price": 314.27,
+      "day_change_pct": -0.3,
+      "zone": {
+        "low": 300.0,
+        "high": 320.55,
+        "score": 4,
+        "touches": 15,
+        "last_touch": "2026-10-25",
+        "distance_pct": 1.22,
+        "backtest": {
+          "wins": 11,
+          "total": 15,
+          "win_rate": 73.3
+        }
+      },
+      "fundamentals": {
+        "pe": 32.7,
+        "roe": null,
+        "de": null,
+        "mcap_cr": 21867.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 375.69,
+      "week_52_low": 300.0,
+      "dma_200": 330.01,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 291.0,
+        "target": 322.66,
+        "risk_pct": 7.4,
+        "reward_pct": 2.7,
+        "rr_ratio": 0.4
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 87.9,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 4.8
+    },
+    {
+      "symbol": "GODREJIND",
+      "name": "Godrej Industries Ltd.",
+      "sector": "Diversified",
+      "current_price": 1054.4,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1026.0,
+        "high": 1049.6,
+        "score": 3,
+        "touches": 6,
+        "last_touch": "2025-10-19",
+        "distance_pct": 0.46,
+        "backtest": {
+          "wins": 5,
+          "total": 6,
+          "win_rate": 83.3
+        }
+      },
+      "fundamentals": {
+        "pe": 22.8,
+        "roe": 10.4,
+        "de": 251.3,
+        "mcap_cr": 35518.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1443.0,
+      "week_52_low": 744.2,
+      "dma_200": 1076.0,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 995.22,
+        "target": 1187.27,
+        "risk_pct": 5.6,
+        "reward_pct": 12.6,
+        "rr_ratio": 2.2
+      },
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 49.0,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 41.7
+    },
+    {
+      "symbol": "APOLLOTYRE",
+      "name": "Apollo Tyres Ltd.",
+      "sector": "Automobile and Auto Components",
+      "current_price": 456.8,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 461.6,
+        "high": 467.4,
+        "score": 4,
+        "touches": 4,
+        "last_touch": "2026-08-23",
+        "distance_pct": 1.05,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 16.6,
+        "roe": 10.5,
+        "de": 31.41,
+        "mcap_cr": 28896.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 532.0,
+      "week_52_low": 365.3,
+      "dma_200": 419.62,
+      "is_above_200dma": true,
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 25.8,
+      "near_52w_low_pct": 25.0
+    },
+    {
+      "symbol": "BHEL",
+      "name": "Bharat Heavy Electricals Ltd.",
+      "sector": "Capital Goods",
+      "current_price": 433.75,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 438.3,
+        "high": 446.5,
+        "score": 4,
+        "touches": 6,
+        "last_touch": "2026-11-12",
+        "distance_pct": 1.05,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 52.4,
+        "roe": 11.3,
+        "de": 22.5,
+        "mcap_cr": 151035.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 464.0,
+      "week_52_low": 239.17,
+      "dma_200": 384.05,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 39.8,
+      "near_52w_low_pct": 81.4
+    },
+    {
+      "symbol": "DELHIVERY",
+      "name": "Delhivery Ltd.",
+      "sector": "Services",
+      "current_price": 467.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 471.95,
+        "high": 490.0,
+        "score": 4,
+        "touches": 9,
+        "last_touch": "2026-08-30",
+        "distance_pct": 1.06,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 191.4,
+        "roe": 1.9,
+        "de": 14.92,
+        "mcap_cr": 35026.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 524.0,
+      "week_52_low": 364.65,
+      "dma_200": 448.12,
+      "is_above_200dma": true,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 52.0,
+      "near_52w_low_pct": 28.1
+    },
+    {
+      "symbol": "HINDZINC",
+      "name": "Hindustan Zinc Ltd.",
+      "sector": "Metals & Mining",
+      "current_price": 540.95,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 546.8,
+        "high": 546.8,
+        "score": 2,
+        "touches": 2,
+        "last_touch": "2025-06-15",
+        "distance_pct": 1.08,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 11.1,
+        "roe": 95.4,
+        "de": 22.21,
+        "mcap_cr": 228569.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 733.0,
+      "week_52_low": 484.0,
+      "dma_200": 566.63,
+      "is_above_200dma": false,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 32.3,
+      "near_52w_low_pct": 11.8
+    },
+    {
+      "symbol": "360ONE",
+      "name": "360 ONE WAM Ltd.",
+      "sector": "Financial Services",
+      "current_price": 1260.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1273.8,
+        "high": 1273.8,
+        "score": 2,
+        "touches": 2,
+        "last_touch": "2025-07-06",
+        "distance_pct": 1.1,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 42.6,
+        "roe": 12.7,
+        "de": 167.38,
+        "mcap_cr": 54676.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1292.0,
+      "week_52_low": 906.05,
+      "dma_200": 1102.75,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 49.1,
+      "near_52w_low_pct": 39.1
+    },
+    {
+      "symbol": "ENDURANCE",
+      "name": "Endurance Technologies Ltd.",
+      "sector": "Automobile and Auto Components",
+      "current_price": 2757.8,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 2789.0,
+        "high": 2823.0,
+        "score": 4.0,
+        "touches": 3,
+        "last_touch": "2026-06-24",
+        "distance_pct": 1.13,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 38.1,
+        "roe": 15.1,
+        "de": 18.8,
+        "mcap_cr": 38792.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 3072.0,
+      "week_52_low": 2142.8,
+      "dma_200": 2586.6,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 45.0,
+      "near_52w_low_pct": 28.7
+    },
+    {
+      "symbol": "BEL",
+      "name": "Bharat Electronics Ltd.",
+      "sector": "Capital Goods",
+      "current_price": 421.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 416.0,
+        "high": 436.0,
+        "score": 4,
+        "touches": 12,
+        "last_touch": "2026-09-07",
+        "distance_pct": 1.16,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 47.8,
+        "roe": 26.7,
+        "de": 0.32,
+        "mcap_cr": 307742.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 473.45,
+      "week_52_low": 354.55,
+      "dma_200": 412.01,
+      "is_above_200dma": true,
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 46.3,
+      "near_52w_low_pct": 18.7
+    },
+    {
+      "symbol": "BLS",
+      "name": "BLS International Services Ltd.",
+      "sector": "Consumer Services",
+      "current_price": 236.97,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 240.0,
+        "high": 240.0,
+        "score": 3,
+        "touches": 2,
+        "last_touch": "2026-10-18",
+        "distance_pct": 1.28,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 13.5,
+        "roe": 27.2,
+        "de": 13.68,
+        "mcap_cr": 9753.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 340.0,
+      "week_52_low": 203.15,
+      "dma_200": 247.95,
+      "is_above_200dma": false,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 47.9,
+      "near_52w_low_pct": 16.6
+    },
+    {
+      "symbol": "LALPATHLAB",
+      "name": "Dr. Lal Path Labs Ltd.",
+      "sector": "Healthcare",
+      "current_price": 1999.5,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1963.0,
+        "high": 2079.0,
+        "score": 4,
+        "touches": 8,
+        "last_touch": "2026-11-08",
+        "distance_pct": 1.3,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 57.3,
+        "roe": 22.6,
+        "de": 8.39,
+        "mcap_cr": 33434.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 2915.0,
+      "week_52_low": 1272.6,
+      "dma_200": 1724.88,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 58.1,
+      "near_52w_low_pct": 57.1
+    },
+    {
+      "symbol": "COROMANDEL",
+      "name": "Coromandel International Ltd.",
+      "sector": "Chemicals",
+      "current_price": 1993.5,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 2019.9,
+        "high": 2129.9,
+        "score": 4,
+        "touches": 8,
+        "last_touch": "2026-11-15",
+        "distance_pct": 1.32,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 37.7,
+        "roe": 11.3,
+        "de": 11.85,
+        "mcap_cr": 58721.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 2499.0,
+      "week_52_low": 1651.1,
+      "dma_200": 1956.52,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 39.5,
+      "near_52w_low_pct": 20.7
+    },
+    {
+      "symbol": "CIEINDIA",
+      "name": "CIE Automotive India Ltd.",
+      "sector": "Automobile and Auto Components",
+      "current_price": 392.5,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 390.55,
+        "high": 401.9,
+        "score": 4.5,
+        "touches": 6,
+        "last_touch": "2026-07-26",
+        "distance_pct": 0.5,
+        "backtest": {
+          "wins": 4,
+          "total": 6,
+          "win_rate": 66.7
+        }
+      },
+      "fundamentals": {
+        "pe": 16.1,
+        "roe": null,
+        "de": 6.63,
+        "mcap_cr": 14890.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 526.0,
+      "week_52_low": 341.0,
+      "dma_200": 425.37,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 378.83,
+        "target": 483.31,
+        "risk_pct": 3.5,
+        "reward_pct": 23.1,
+        "rr_ratio": 6.6
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 58.1,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 15.1
+    },
+    {
+      "symbol": "DEEPAKNTR",
+      "name": "Deepak Nitrite Ltd.",
+      "sector": "Chemicals",
+      "current_price": 1606.5,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1629.9,
+        "high": 1629.9,
+        "score": 3,
+        "touches": 2,
+        "last_touch": "2026-11-15",
+        "distance_pct": 1.46,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 20.6,
+        "roe": 17.6,
+        "de": 27.03,
+        "mcap_cr": 21912.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 1897.9,
+      "week_52_low": 1280.0,
+      "dma_200": 1614.79,
+      "is_above_200dma": false,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 42.6,
+      "near_52w_low_pct": 25.5
+    },
+    {
+      "symbol": "CGPOWER",
+      "name": "CG Power and Industrial Solutions Ltd.",
+      "sector": "Capital Goods",
+      "current_price": 785.1,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 797.55,
+        "high": 797.55,
+        "score": 2.5,
+        "touches": 2,
+        "last_touch": "2025-09-21",
+        "distance_pct": 1.59,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 90.0,
+        "roe": 16.4,
+        "de": 1.89,
+        "mcap_cr": 123695.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 980.9,
+      "week_52_low": 525.5,
+      "dma_200": 838.2,
+      "is_above_200dma": false,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 42.5,
+      "near_52w_low_pct": 49.4
+    },
+    {
+      "symbol": "EMBASSY",
+      "name": "EMBASSY OFFICE PARKS REIT",
+      "sector": "Realty",
+      "current_price": 432.05,
+      "day_change_pct": 1.26,
+      "zone": {
+        "low": 407.0,
+        "high": 435.0,
+        "score": 4,
+        "touches": 19,
+        "last_touch": "2026-11-24",
+        "distance_pct": 0.68,
+        "backtest": {
+          "wins": 14,
+          "total": 19,
+          "win_rate": 73.7
+        }
+      },
+      "fundamentals": {
+        "pe": 35.9,
+        "roe": null,
+        "de": null,
+        "mcap_cr": 35064.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 462.0,
+      "week_52_low": 407.0,
+      "dma_200": 431.1,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 394.79,
+        "target": 446.92,
+        "risk_pct": 8.6,
+        "reward_pct": 3.4,
+        "rr_ratio": 0.4
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 78.0,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 6.2
+    },
+    {
+      "symbol": "CCL",
+      "name": "CCL Products (I) Ltd.",
+      "sector": "Fast Moving Consumer Goods",
+      "current_price": 978.85,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 998.0,
+        "high": 1004.7,
+        "score": 3.0,
+        "touches": 3,
+        "last_touch": "2026-11-15",
+        "distance_pct": 1.96,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 28.3,
+        "roe": 19.4,
+        "de": 46.02,
+        "mcap_cr": 13052.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1242.2,
+      "week_52_low": 885.7,
+      "dma_200": 1076.47,
+      "is_above_200dma": false,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 53.3,
+      "near_52w_low_pct": 10.5
+    },
+    {
+      "symbol": "BAJAJHLDNG",
+      "name": "Bajaj Holdings & Investment Ltd.",
+      "sector": "Financial Services",
+      "current_price": 12175.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 12419.45,
+        "high": 12899.95,
+        "score": 3,
+        "touches": 6,
+        "last_touch": "2025-04-23",
+        "distance_pct": 2.01,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 14.6,
+        "roe": 11.6,
+        "de": null,
+        "mcap_cr": 135500.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 12899.0,
+      "week_52_low": 8588.0,
+      "dma_200": 10740.43,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 29.2,
+      "near_52w_low_pct": 41.8
+    },
+    {
+      "symbol": "CGCL",
+      "name": "Capri Global Capital Ltd.",
+      "sector": "Financial Services",
+      "current_price": 247.25,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 252.5,
+        "high": 252.5,
+        "score": 3,
+        "touches": 2,
+        "last_touch": "2026-11-15",
+        "distance_pct": 2.12,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 18.2,
+        "roe": 17.9,
+        "de": 383.4,
+        "mcap_cr": 23789.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 287.45,
+      "week_52_low": 151.1,
+      "dma_200": 218.53,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 13.3,
+      "near_52w_low_pct": 63.6
+    },
+    {
+      "symbol": "EIHOTEL",
+      "name": "EIH Ltd.",
+      "sector": "Consumer Services",
+      "current_price": 363.15,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 351.85,
+        "high": 358.0,
+        "score": 2,
+        "touches": 5,
+        "last_touch": "2025-12-17",
+        "distance_pct": 1.42,
+        "backtest": {
+          "wins": 4,
+          "total": 5,
+          "win_rate": 80.0
+        }
+      },
+      "fundamentals": {
+        "pe": 30.7,
+        "roe": 14.7,
+        "de": 5.28,
+        "mcap_cr": 22710.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 378.25,
+      "week_52_low": 271.15,
+      "dma_200": 313.65,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 341.29,
+        "target": 319.9,
+        "risk_pct": 6.0,
+        "reward_pct": -11.9,
+        "rr_ratio": -2.0
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 58.6,
+      "confidence": "LOW",
+      "near_52w_low_pct": 33.9
+    },
+    {
+      "symbol": "INDIGO",
+      "name": "InterGlobe Aviation Ltd.",
+      "sector": "Services",
+      "current_price": 5820.0,
+      "day_change_pct": 2.75,
+      "zone": {
+        "low": 5950.0,
+        "high": 6018.0,
+        "score": 3.5,
+        "touches": 6,
+        "last_touch": "2025-11-23",
+        "distance_pct": 2.23,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 26.9,
+        "roe": -60.1,
+        "de": 1738.69,
+        "mcap_cr": 225041.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 5820.0,
+      "week_52_low": 3895.2,
+      "dma_200": 4894.57,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 49.9,
+      "near_52w_low_pct": 49.4
+    },
+    {
+      "symbol": "GRSE",
+      "name": "Garden Reach Shipbuilders & Engineers Ltd.",
+      "sector": "Capital Goods",
+      "current_price": 2223.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 2168.6,
+        "high": 2188.8,
+        "score": 3.5,
+        "touches": 4,
+        "last_touch": "2026-02-01",
+        "distance_pct": 1.54,
+        "backtest": {
+          "wins": 4,
+          "total": 4,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 31.1,
+        "roe": 31.5,
+        "de": 1.42,
+        "mcap_cr": 25465.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 3339.0,
+      "week_52_low": 1842.0,
+      "dma_200": 2458.14,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 2103.54,
+        "target": 2957.15,
+        "risk_pct": 5.4,
+        "reward_pct": 33.0,
+        "rr_ratio": 6.1
+      },
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 30.6,
+      "confidence": "LOW",
+      "near_52w_low_pct": 20.7
+    },
+    {
+      "symbol": "GODREJPROP",
+      "name": "Godrej Properties Ltd.",
+      "sector": "Realty",
+      "current_price": 1850.3,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1894.4,
+        "high": 1894.4,
+        "score": 2.5,
+        "touches": 2,
+        "last_touch": "2026-02-22",
+        "distance_pct": 2.38,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 41.3,
+        "roe": 7.0,
+        "de": 102.42,
+        "mcap_cr": 55736.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 2180.0,
+      "week_52_low": 1434.0,
+      "dma_200": 1805.94,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 30.6,
+      "near_52w_low_pct": 29.0
+    },
+    {
+      "symbol": "APLAPOLLO",
+      "name": "APL Apollo Tubes Ltd.",
+      "sector": "Capital Goods",
+      "current_price": 1597.1,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1635.3,
+        "high": 1643.35,
+        "score": 2.5,
+        "touches": 3,
+        "last_touch": "2025-01-26",
+        "distance_pct": 2.39,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 32.9,
+        "roe": 25.3,
+        "de": 16.77,
+        "mcap_cr": 44345.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 2312.3,
+      "week_52_low": 1342.2,
+      "dma_200": 1981.58,
+      "is_above_200dma": false,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 53.5,
+      "near_52w_low_pct": 19.0
+    },
+    {
+      "symbol": "GILLETTE",
+      "name": "Gillette India Ltd.",
+      "sector": "Fast Moving Consumer Goods",
+      "current_price": 7383.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 7206.0,
+        "high": 7206.0,
+        "score": 2,
+        "touches": 2,
+        "last_touch": "2026-03-29",
+        "distance_pct": 2.4,
+        "backtest": {
+          "wins": 2,
+          "total": 2,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 35.8,
+        "roe": 61.1,
+        "de": 0.0,
+        "mcap_cr": 24058.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 8925.0,
+      "week_52_low": 6860.0,
+      "dma_200": 7608.52,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 6989.82,
+        "target": 8071.5,
+        "risk_pct": 5.3,
+        "reward_pct": 9.3,
+        "rr_ratio": 1.8
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 60.9,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 7.6
+    },
+    {
+      "symbol": "BAGMANE",
+      "name": "Bagmane Prime Office REIT",
+      "sector": "Realty",
+      "current_price": 107.81,
+      "day_change_pct": 0.58,
+      "zone": {
+        "low": 103.66,
+        "high": 105.2,
+        "score": 4,
+        "touches": 5,
+        "last_touch": "2026-11-01",
+        "distance_pct": 2.42,
+        "backtest": {
+          "wins": 3,
+          "total": 5,
+          "win_rate": 60.0
+        }
+      },
+      "fundamentals": {
+        "pe": null,
+        "roe": null,
+        "de": null,
+        "mcap_cr": null
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 111.94,
+      "week_52_low": 102.25,
+      "dma_200": null,
+      "is_above_200dma": null,
+      "risk_reward": {
+        "stop_loss": 100.55,
+        "target": 111.2,
+        "risk_pct": 6.7,
+        "reward_pct": 3.1,
+        "rr_ratio": 0.5
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 88.2,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 5.4
+    },
+    {
+      "symbol": "BBOX",
+      "name": "Black Box Ltd.",
+      "sector": "Information Technology",
+      "current_price": 1076.1,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 1103.0,
+        "high": 1103.0,
+        "score": 2.5,
+        "touches": 2,
+        "last_touch": "2026-06-07",
+        "distance_pct": 2.5,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 77.5,
+        "roe": 20.9,
+        "de": 109.55,
+        "mcap_cr": 19111.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1165.0,
+      "week_52_low": 444.3,
+      "dma_200": 787.55,
+      "is_above_200dma": true,
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 35.4,
+      "near_52w_low_pct": 142.2
+    },
+    {
+      "symbol": "CHOICEIN",
+      "name": "Choice International Ltd.",
+      "sector": "Financial Services",
+      "current_price": 769.4,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 789.0,
+        "high": 860.5,
+        "score": 4,
+        "touches": 17,
+        "last_touch": "2026-09-27",
+        "distance_pct": 2.55,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 64.9,
+        "roe": 15.8,
+        "de": 61.69,
+        "mcap_cr": 17179.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 860.5,
+      "week_52_low": 568.7,
+      "dma_200": 731.09,
+      "is_above_200dma": true,
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 25.6,
+      "near_52w_low_pct": 35.3
+    },
+    {
+      "symbol": "DOMS",
+      "name": "DOMS Industries Ltd.",
+      "sector": "Fast Moving Consumer Goods",
+      "current_price": 2319.5,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 2250.0,
+        "high": 2346.0,
+        "score": 3.5,
+        "touches": 11,
+        "last_touch": "2026-02-01",
+        "distance_pct": 1.14,
+        "backtest": {
+          "wins": 11,
+          "total": 11,
+          "win_rate": 100.0
+        }
+      },
+      "fundamentals": {
+        "pe": 72.0,
+        "roe": 15.9,
+        "de": 18.99,
+        "mcap_cr": 14077.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 2755.0,
+      "week_52_low": 1775.0,
+      "dma_200": 2206.89,
+      "is_above_200dma": true,
+      "risk_reward": {
+        "stop_loss": 2182.5,
+        "target": 2411.56,
+        "risk_pct": 5.9,
+        "reward_pct": 4.0,
+        "rr_ratio": 0.7
+      },
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 46.1,
+      "confidence": "HIGH",
+      "near_52w_low_pct": 30.7
+    },
+    {
+      "symbol": "HINDPETRO",
+      "name": "Hindustan Petroleum Corporation Ltd.",
+      "sector": "Oil Gas & Consumable Fuels",
+      "current_price": 393.5,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 404.25,
+        "high": 423.0,
+        "score": 4,
+        "touches": 12,
+        "last_touch": "2026-11-15",
+        "distance_pct": 2.73,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 58.3,
+        "roe": 2.6,
+        "de": 140.2,
+        "mcap_cr": 83730.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 508.45,
+      "week_52_low": 316.2,
+      "dma_200": 375.77,
+      "is_above_200dma": true,
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 35.2,
+      "near_52w_low_pct": 24.4
+    },
+    {
+      "symbol": "CAMS",
+      "name": "Computer Age Management Services Ltd.",
+      "sector": "Financial Services",
+      "current_price": 728.2,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 715.5,
+        "high": 722.0,
+        "score": 3,
+        "touches": 5,
+        "last_touch": "2026-06-14",
+        "distance_pct": 0.85,
+        "backtest": {
+          "wins": 3,
+          "total": 5,
+          "win_rate": 60.0
+        }
+      },
+      "fundamentals": {
+        "pe": 35.5,
+        "roe": 38.2,
+        "de": 4.1,
+        "mcap_cr": 18107.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 844.9,
+      "week_52_low": 611.4,
+      "dma_200": 733.74,
+      "is_above_200dma": false,
+      "risk_reward": {
+        "stop_loss": 694.04,
+        "target": 776.32,
+        "risk_pct": 4.7,
+        "reward_pct": 6.6,
+        "rr_ratio": 1.4
+      },
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 42.4,
+      "confidence": "MEDIUM",
+      "near_52w_low_pct": 19.1
+    },
+    {
+      "symbol": "AEGISVOPAK",
+      "name": "Aegis Vopak Terminals Ltd.",
+      "sector": "Oil Gas & Consumable Fuels",
+      "current_price": 312.2,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 320.95,
+        "high": 320.95,
+        "score": 3,
+        "touches": 2,
+        "last_touch": "2026-09-20",
+        "distance_pct": 2.8,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 122.0,
+        "roe": 7.0,
+        "de": 89.72,
+        "mcap_cr": 34591.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 320.95,
+      "week_52_low": 158.0,
+      "dma_200": 246.66,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 43.8,
+      "near_52w_low_pct": 97.6
+    },
+    {
+      "symbol": "CEATLTD",
+      "name": "Ceat Ltd.",
+      "sector": "Automobile and Auto Components",
+      "current_price": 3715.5,
+      "day_change_pct": 4.07,
+      "zone": {
+        "low": 3824.8,
+        "high": 4044.0,
+        "score": 4.5,
+        "touches": 15,
+        "last_touch": "2026-08-16",
+        "distance_pct": 2.94,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 29.1,
+        "roe": 10.8,
+        "de": 81.81,
+        "mcap_cr": 14978.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 4128.3,
+      "week_52_low": 3012.6,
+      "dma_200": 3454.54,
+      "is_above_200dma": true,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 28.3,
+      "near_52w_low_pct": 23.3
+    },
+    {
+      "symbol": "DATAPATTNS",
+      "name": "Data Patterns (India) Ltd.",
+      "sector": "Capital Goods",
+      "current_price": 4693.0,
+      "day_change_pct": 0.0,
+      "zone": {
+        "low": 4831.7,
+        "high": 4831.7,
+        "score": 3.5,
+        "touches": 2,
+        "last_touch": "2026-07-26",
+        "distance_pct": 2.96,
+        "backtest": null
+      },
+      "fundamentals": {
+        "pe": 106.2,
+        "roe": 14.8,
+        "de": 0.43,
+        "mcap_cr": 26273.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 5000.0,
+      "week_52_low": 2131.0,
+      "dma_200": 4109.11,
+      "is_above_200dma": true,
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 14.2,
+      "near_52w_low_pct": 120.2
+    }
+  ],
+  "deep_value": [
+    {
+      "symbol": "TECHM",
+      "name": "Tech Mahindra",
+      "sector": "IT",
+      "current_price": 955.5,
+      "day_change_pct": 0.0,
+      "zone": null,
+      "fundamentals": {
+        "pe": 30.9,
+        "roe": 19.2,
+        "de": 7.25,
+        "mcap_cr": 178399.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 1869.4,
+      "week_52_low": 886.5,
+      "dma_200": 1501.83,
+      "is_above_200dma": false,
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 49.0,
+      "below_support_pct": 21.0,
+      "near_52w_low_pct": 7.8
+    },
+    {
+      "symbol": "APTUS",
+      "name": "Aptus Value Housing Finance India Ltd.",
+      "sector": "Financial Services",
+      "current_price": 169.85,
+      "day_change_pct": 0.0,
+      "zone": null,
+      "fundamentals": {
+        "pe": 8.3,
+        "roe": 20.3,
+        "de": 154.06,
+        "mcap_cr": 8506.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 309.0,
+      "week_52_low": 168.22,
+      "dma_200": 239.23,
+      "is_above_200dma": false,
+      "vol_signal": "\u2193 Bullish",
+      "delivery_pct": 69.7,
+      "below_support_pct": 0.9,
+      "near_52w_low_pct": 1.0
+    },
+    {
+      "symbol": "CHAMBLFERT",
+      "name": "Chambal Fertilizers & Chemicals Ltd.",
+      "sector": "Chemicals",
+      "current_price": 348.3,
+      "day_change_pct": 0.0,
+      "zone": null,
+      "fundamentals": {
+        "pe": 7.3,
+        "roe": 18.1,
+        "de": 15.63,
+        "mcap_cr": 13955.0
+      },
+      "fund_verdict": "STRONG",
+      "week_52_high": 497.8,
+      "week_52_low": 343.75,
+      "dma_200": 427.04,
+      "is_above_200dma": false,
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 60.5,
+      "below_support_pct": 0.5,
+      "near_52w_low_pct": 1.3
+    },
+    {
+      "symbol": "FIVESTAR",
+      "name": "Five-Star Business Finance Ltd.",
+      "sector": "Financial Services",
+      "current_price": 355.85,
+      "day_change_pct": 0.0,
+      "zone": null,
+      "fundamentals": {
+        "pe": 9.4,
+        "roe": 15.2,
+        "de": 100.85,
+        "mcap_cr": 10505.0
+      },
+      "fund_verdict": "OK",
+      "week_52_high": 606.9,
+      "week_52_low": 338.15,
+      "dma_200": 469.41,
+      "is_above_200dma": false,
+      "vol_signal": "\u2191 Caution",
+      "delivery_pct": 60.4,
+      "below_support_pct": 8.0,
+      "near_52w_low_pct": 5.2
+    }
+  ],
+  "falling_knife": [
+    {
+      "symbol": "COCHINSHIP",
+      "name": "Cochin Shipyard Ltd.",
+      "sector": "Capital Goods",
+      "current_price": 1124.5,
+      "day_change_pct": 0.0,
+      "zone": null,
+      "fundamentals": {
+        "pe": 47.2,
+        "roe": 10.7,
+        "de": 38.84,
+        "mcap_cr": 29583.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1842.8,
+      "week_52_low": 1071.1,
+      "dma_200": 1396.65,
+      "is_above_200dma": false,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 36.5,
+      "below_support_pct": 4.7,
+      "near_52w_low_pct": 5.0
+    },
+    {
+      "symbol": "CONCORDBIO",
+      "name": "Concord Biotech Ltd.",
+      "sector": "Healthcare",
+      "current_price": 594.9,
+      "day_change_pct": 0.0,
+      "zone": null,
+      "fundamentals": {
+        "pe": 44.5,
+        "roe": 14.3,
+        "de": 0.08,
+        "mcap_cr": 12447.0
+      },
+      "fund_verdict": "WEAK",
+      "week_52_high": 1615.0,
+      "week_52_low": 527.8,
+      "dma_200": 1175.76,
+      "is_above_200dma": false,
+      "vol_signal": "\u2192 Neutral",
+      "delivery_pct": 33.0,
+      "below_support_pct": 39.7,
+      "near_52w_low_pct": 12.7
+    }
+  ],
+  "sector_strength": {
+    "Telecom": 100.0,
+    "Consumer": 100.0,
+    "Pharma": 100.0,
+    "Finance": 100.0,
+    "Cement": 100.0,
+    "Infrastructure": 100.0,
+    "IT": 83.3,
+    "Auto": 83.3,
+    "Banking": 81.2,
+    "Healthcare": 80.0,
+    "Automobile and Auto Components": 80.0,
+    "Information Technology": 71.4,
+    "Consumer Services": 71.4,
+    "Construction": 66.7,
+    "Services": 66.7,
+    "Oil Gas & Consumable Fuels": 62.5,
+    "FMCG": 60.0,
+    "Insurance": 50.0,
+    "Telecommunication": 50.0,
+    "Financial Services": 48.4,
+    "Realty": 42.9,
+    "Capital Goods": 42.4,
+    "Chemicals": 41.7,
+    "Metals": 33.3,
+    "Fast Moving Consumer Goods": 28.6,
+    "Consumer Durables": 28.6,
+    "Power": 20.0,
+    "Energy": 0.0,
+    "Retail": 0.0,
+    "Conglomerate": 0.0,
+    "Mining": 0.0,
+    "Construction Materials": 0.0,
+    "Diversified": 0.0,
+    "Metals & Mining": 0.0
+  },
+  "tier1_count": 60,
+  "tier2_count": 186
+}
